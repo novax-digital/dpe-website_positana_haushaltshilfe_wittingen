@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Home, HeartPulse, Stethoscope, Wrench, Phone, ArrowRight, Star, Shield, Heart, FileCheck, Wallet, BadgeCheck } from "lucide-react";
+import { Home, Users, Car, Wrench, Phone, ArrowRight, Star, Shield, Heart, FileCheck, Wallet, BadgeCheck } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import heroImg from "@/assets/hero.jpg";
 import SEO from "@/components/SEO";
@@ -10,8 +10,8 @@ const Index = () => {
   return (
     <>
       <SEO
-        title="Ambulante Pflege & Betreuung"
-        description="Positana Pflege Wittingen: Ambulante Pflege, Grund- und Behandlungspflege, Haushaltshilfe, Hausmeisterdienst und Alltagsbegleitung. Seit 1993."
+        title="Haushaltshilfe, Alltagsbegleitung & Fahrdienste"
+        description="Positana Haushaltshilfe Wittingen: Haushaltshilfe, Alltagsbegleitung, Fahrdienste und Hausmeisterdienst. Seit 1993. Direkte Abrechnung mit der Pflegekasse."
       />
       <section className="relative min-h-[85vh] flex items-center">
         <div className="absolute inset-0">
@@ -88,24 +88,24 @@ const Index = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
             {[
               {
-                icon: HeartPulse,
-                title: "Grundpflege",
-                examples: ["Tägliche Grundpflege", "Pflege nach Schlaganfall", "24-Stunden-Betreuung"],
-                anchor: "grundpflege",
-                wide: false,
-              },
-              {
-                icon: Stethoscope,
-                title: "Behandlungspflege",
-                examples: ["Wundversorgung & Verbände", "Medikamentengabe & Injektionen", "Palliativ- & Intensivpflege"],
-                anchor: "behandlungspflege",
-                wide: false,
-              },
-              {
                 icon: Home,
                 title: "Haushaltshilfe",
-                examples: ["Hilfe im Alltag", "Begleitung bei Demenz", "Einkaufs- & Fahrdienst"],
+                examples: ["Reinigung & Wäschepflege", "Einkäufe erledigen", "Kochen & Mahlzeiten"],
                 anchor: "haushaltshilfe",
+                wide: false,
+              },
+              {
+                icon: Users,
+                title: "Alltagsbegleitung",
+                examples: ["Spaziergänge & Gesellschaft", "Arztbesuche begleiten", "Behördengänge"],
+                anchor: "alltagsbegleitung",
+                wide: false,
+              },
+              {
+                icon: Car,
+                title: "Fahrdienste",
+                examples: ["Arztfahrten", "Einkaufsfahrten", "Besuche bei Angehörigen"],
+                anchor: "fahrdienste",
                 wide: false,
               },
               {
@@ -152,8 +152,8 @@ const Index = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-4xl mx-auto">
             {[
               { step: "Schritt 1", title: "Kostenlose Beratung", text: "Persönliches Gespräch bei Ihnen zu Hause – wir klären Pflegegrad, Abrechnung mit der Pflegekasse und Entlastungsmöglichkeiten." },
-              { step: "Schritt 2", title: "Angebotserstellung", text: "Wir erstellen ein maßgeschneidertes Angebot und weisen Ihnen nach Möglichkeit eine feste Pflegekraft zu." },
-              { step: "Schritt 3", title: "Start der Versorgung", text: "Ihre persönliche Pflege- und Betreuungskraft beginnt die regelmäßige Versorgung – verlässlich und einfühlsam." },
+              { step: "Schritt 2", title: "Angebotserstellung", text: "Wir erstellen ein maßgeschneidertes Angebot und stimmen nach Möglichkeit feste Mitarbeitende und Termine ab." },
+              { step: "Schritt 3", title: "Start der Unterstützung", text: "Ihre persönliche Haushalts- oder Betreuungskraft beginnt die regelmäßige Unterstützung – verlässlich und einfühlsam." },
             ].map((item) => (
               <div key={item.step} className="fade-in-section text-center">
                 <div className="text-3xl md:text-4xl font-serif text-primary-foreground mb-3">{item.step}</div>
@@ -194,7 +194,7 @@ const Index = () => {
               {
                 icon: BadgeCheck,
                 title: "Geprüfte Mitarbeitende",
-                text: "Alle Betreuungskräfte sind geschult und legen ein Führungszeugnis vor.",
+                text: "Alle Mitarbeitenden sind geschult und legen ein Führungszeugnis vor.",
               },
             ].map((item) => (
               <div

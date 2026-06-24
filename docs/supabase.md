@@ -18,7 +18,7 @@ SUPABASE_SERVICE_ROLE_KEY=...
 SUPABASE_DB_URL=postgres://postgres.PROJECT_REF:PASSWORT@REGION.pooler.supabase.com:5432/postgres
 SUPABASE_RESUME_BUCKET=resumes
 RESEND_API_KEY=...
-RESEND_FROM_EMAIL=Positana Pflege <kontakt@positana-pflege-wittingen.de>
+RESEND_FROM_EMAIL=Positana Haushaltshilfe <kontakt@positana-haushaltshilfe-wittingen.de>
 RESEND_NOTIFICATION_EMAIL=info@wl-pflege.de
 ADMIN_EMAIL=p.polley@deutsche-pflegeentwicklung.de
 ADMIN_PASSWORD=...
@@ -53,6 +53,7 @@ SKIP_ADMIN_UPSERT=true npm run supabase:setup
 Die SQL-Dateien liegen unter `supabase/migrations`. Sie stammen aus der Lovable-Basis, wurden aber für diese Astro-Version an zwei Stellen angepasst:
 
 - Standard-Ort für Jobs ist `Wittingen`.
+- Ratgeber-Defaults und öffentliche Seiten sind auf Positana Haushaltshilfe Wittingen ausgerichtet.
 - Kontaktanfragen, Bewerbungen und Datei-Uploads werden nicht öffentlich direkt in Supabase geschrieben, sondern über Astro-API-Routen validiert und mit Service-Role gespeichert.
 
 ## Routen

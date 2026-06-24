@@ -127,17 +127,16 @@ const Karriere = ({ jobs = [] }: { jobs?: JobListing[] }) => {
 
   return (
     <div>
-      <SEO title="Karriere" description="Pflegejobs bei Positana Pflege Wittingen. Bewerben Sie sich als Pflegefachkraft, Pflegehilfskraft oder Alltagsbegleiter:in – flexible Arbeitszeiten, faire Vergütung." />
+      <SEO title="Karriere" description="Jobs bei Positana Haushaltshilfe in Wittingen. Bewerben Sie sich als Haushaltshilfe, Alltagsbegleiter:in oder Fahrer:in - flexible Arbeitszeiten, faire Vergütung." />
       {/* Hero */}
       <section className="bg-primary text-primary-foreground py-20">
         <div className="container mx-auto px-4 max-w-4xl text-center">
-          <p className="text-sm uppercase tracking-widest mb-4 opacity-80">Pflegejobs</p>
-          <h1 className="font-serif text-4xl md:text-5xl mb-6">Pflege mit Herz und Haltung</h1>
+          <p className="text-sm uppercase tracking-widest mb-4 opacity-80">Jobs mit Sinn</p>
+          <h1 className="font-serif text-4xl md:text-5xl mb-6">Arbeiten im Dienste der Menschen</h1>
           <p className="text-lg leading-relaxed opacity-90 max-w-2xl mx-auto">
-            Die Positana Pflege Wittingen gehört zur Häusliche Krankenpflegedienst Meike Wertig-Lietz GmbH –
-            eines inhabergeführten Unternehmens mit langjähriger Erfahrung in der stationären und ambulanten
-            Pflege- und Betreuungsbranche. Werden Sie Teil eines Teams, in dem Menschlichkeit und Fachkompetenz
-            zusammengehören.
+            Positana Haushaltshilfe Wittingen gehört zur Häusliche Krankenpflegedienst Meike Wertig-Lietz GmbH –
+            einem inhabergeführten Unternehmen mit langjähriger Erfahrung in Betreuung, Entlastung und Versorgung.
+            Werden Sie Teil eines Teams, in dem Menschlichkeit, Zuverlässigkeit und praktische Hilfe zusammengehören.
           </p>
         </div>
       </section>
@@ -146,11 +145,10 @@ const Karriere = ({ jobs = [] }: { jobs?: JobListing[] }) => {
       <section className="py-16">
         <div className="container mx-auto px-4 max-w-3xl">
           <p className="text-lg leading-relaxed text-muted-foreground">
-            In unserer Wittinger Filiale arbeiten ortsansässige Pflegekräfte für Seniorinnen und Senioren
-            sowie Menschen mit Pflegegrad. Ob in der Grund- und Behandlungspflege, in der Alltagsbegleitung
-            oder in der hauswirtschaftlichen Versorgung – Sie leisten einen wertvollen Beitrag zur Lebensqualität
-            unserer Kundinnen und Kunden. Vertrauen, Menschlichkeit und fachliche Leistungsbereitschaft sind die
-            Werte, die uns leiten.
+            In unserer Wittinger Filiale arbeiten ortsansässige Mitarbeitende für Seniorinnen und Senioren
+            sowie Menschen mit Pflegegrad. Als Haushaltshilfe, Alltagsbegleiter:in oder Fahrer:in leisten Sie
+            einen wertvollen Beitrag zur Lebensqualität unserer Kundinnen und Kunden. Vertrauen, Menschlichkeit
+            und Verlässlichkeit sind die Werte, die uns leiten.
           </p>
         </div>
       </section>

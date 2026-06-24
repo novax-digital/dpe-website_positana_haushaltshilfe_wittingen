@@ -1,52 +1,51 @@
 import { Link } from "react-router-dom";
-import { HeartPulse, Stethoscope, Home, Wrench, ArrowRight } from "lucide-react";
+import { Home, Users, Car, Wrench, ArrowRight } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import SEO from "@/components/SEO";
 
 const sections = [
   {
-    id: "grundpflege",
-    icon: HeartPulse,
-    title: "Grundpflege",
-    description:
-      "In der Grundpflege unterstützen wir Sie einfühlsam bei den täglichen pflegerischen Aufgaben – mit Respekt, Geduld und fachlicher Kompetenz.",
-    examples: [
-      "Hilfe bei der täglichen Grundpflege",
-      "Pflege nach Schlaganfall",
-      "Pflege bei künstlicher Ernährung",
-      "24-Stunden-Betreuung",
-    ],
-  },
-  {
-    id: "behandlungspflege",
-    icon: Stethoscope,
-    title: "Behandlungspflege",
-    description:
-      "Medizinische Pflegeleistungen auf ärztliche Verordnung – durchgeführt von erfahrenen Pflegefachkräften mit höchster Sorgfalt.",
-    examples: [
-      "Wundversorgung und Verbandwechsel aller Art",
-      "Medikamentengabe und Injektionen (z.B. bei Diabetes)",
-      "Blutdruck- und Blutzuckermessung",
-      "Stoma-, Katheter- und Portversorgung",
-      "Palliativ-, Intensiv- und Heimbeatmungspflege",
-      "An- und Ausziehen von Kompressionsstrümpfen",
-      "24-Stunden-Betreuung",
-    ],
-  },
-  {
     id: "haushaltshilfe",
     icon: Home,
     title: "Haushaltshilfe",
     description:
-      "In der sozialen und hauswirtschaftlichen Versorgung helfen wir Ihnen, selbstständig und sicher in Ihrem Zuhause zu leben.",
+      "Wir übernehmen die täglichen Aufgaben, die Ihnen schwerfallen – damit Sie sich auf das konzentrieren können, was Ihnen wichtig ist.",
     examples: [
-      "Fördern und Erhalten der Selbständigkeit",
-      "Hilfe im Alltag",
-      "Begleitung und Betreuung bei Demenz",
-      "Angehörigen-Schulungen und -Betreuung",
-      "Haushalts- und Einkaufshilfen",
-      "Garten- und Winterdienst",
-      "Fahrdienst",
+      "Reinigung der Wohnung und Fenster",
+      "Wäsche waschen, bügeln und zusammenlegen",
+      "Einkäufe planen und erledigen",
+      "Mahlzeiten zubereiten",
+      "Müll entsorgen und Ordnung halten",
+      "Blumen gießen und leichte Gartenarbeit",
+    ],
+  },
+  {
+    id: "alltagsbegleitung",
+    icon: Users,
+    title: "Alltagsbegleitung",
+    description:
+      "Manchmal braucht es einfach jemanden an der Seite. Unsere Alltagsbegleiter schenken Zeit, Aufmerksamkeit und Sicherheit.",
+    examples: [
+      "Gemeinsame Spaziergänge",
+      "Begleitung zu Arztterminen",
+      "Unterstützung bei Behördengängen",
+      "Gesellschaft leisten und Gespräche führen",
+      "Vorlesen und gemeinsame Aktivitäten",
+      "Erinnerungspflege und Gedächtnistraining",
+    ],
+  },
+  {
+    id: "fahrdienste",
+    icon: Car,
+    title: "Fahrdienste",
+    description:
+      "Mobil bleiben, auch ohne eigenes Auto. Wir bringen Sie sicher und bequem dorthin, wo Sie hin möchten.",
+    examples: [
+      "Fahrten zu Arztterminen",
+      "Einkaufsfahrten",
+      "Besuche bei Familie und Freunden",
+      "Fahrten zu Therapien und Reha",
+      "Begleitung bei längeren Ausflügen",
       "Botengänge",
     ],
   },
@@ -72,13 +71,13 @@ const Leistungen = () => {
 
   return (
     <>
-      <SEO title="Leistungen" description="Grundpflege, Behandlungspflege, Haushaltshilfe und Hausmeisterdienst in Wittingen. Positana Pflege betreut Sie zuverlässig und einfühlsam." />
+      <SEO title="Leistungen" description="Haushaltshilfe, Alltagsbegleitung, Fahrdienste und Hausmeisterdienst in Wittingen. Positana unterstützt Sie zuverlässig im Alltag." />
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16 fade-in-section">
             <h1 className="font-serif text-4xl md:text-5xl mb-4">Unsere Leistungen</h1>
             <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-              Mit langjähriger Erfahrung und kompetenten Fachkräften garantieren wir eine qualitativ hochwertige und dabei individuelle Rund-um-die-Uhr-Versorgung.
+              Jeder Mensch ist anders – deshalb passen wir unsere Unterstützung genau an Ihre Situation an.
             </p>
           </div>
 

@@ -9,13 +9,13 @@ const Abrechnung = () => {
 
   return (
     <>
-      <SEO title="Abrechnung & Kosten" description="Pflegeleistungen direkt mit Pflege- und Krankenkasse abrechnen: Pflegesachleistungen §36, Behandlungspflege §37 und Entlastungsbetrag §45b. Positana Pflege Wittingen berät Sie transparent." />
+      <SEO title="Abrechnung & Kosten" description="Haushaltshilfe, Alltagsbegleitung und Fahrdienste über den Entlastungsbetrag §45b abrechnen. Positana Haushaltshilfe Wittingen berät Sie transparent." />
       <section className="py-20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 fade-in-section">
           <h1 className="font-serif text-4xl md:text-5xl mb-4">Abrechnung & Kosten</h1>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Viele unserer Leistungen werden von der Pflegekasse übernommen. Wir kümmern uns um die Abrechnung – Sie kümmern sich um nichts.
+            Viele unserer Leistungen können über den Entlastungsbetrag finanziert werden. Wir kümmern uns um die Abrechnung – Sie kümmern sich um nichts.
           </p>
         </div>
 

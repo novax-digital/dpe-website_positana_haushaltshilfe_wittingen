@@ -8,17 +8,17 @@ const steps = [
   {
     icon: Phone,
     title: "Kostenlose Beratung",
-    text: "Der erste Schritt ist ein persönliches Gespräch in Ihrer vertrauten Umgebung – kostenlos und unverbindlich. Wir nehmen uns Zeit, Ihre Situation kennenzulernen und klären gemeinsam Fragen zu Pflegegrad, Budget, Abrechnung mit der Pflegekasse und weiteren Entlastungsmöglichkeiten. So haben Sie von Anfang an einen transparenten Überblick.",
+    text: "Der erste Schritt ist ein persönliches Gespräch in Ihrer vertrauten Umgebung – kostenlos und unverbindlich. Wir nehmen uns Zeit, Ihre Situation kennenzulernen und klären gemeinsam Fragen zu Pflegegrad, Entlastungsbetrag, Abrechnung mit der Pflegekasse und möglichen Eigenanteilen.",
   },
   {
     icon: FileText,
     title: "Angebotserstellung",
-    text: "Auf Grundlage der Beratung entwickeln wir ein maßgeschneidertes Angebot. Alle Leistungen werden übersichtlich und nachvollziehbar dargestellt – Sie wissen genau, welche Unterstützung Sie erwartet. Nach Möglichkeit weisen wir Ihnen eine feste Mitarbeiterin zu und vereinbaren die ersten Termine.",
+    text: "Auf Grundlage der Beratung entwickeln wir ein maßgeschneidertes Angebot. Alle Leistungen werden übersichtlich und nachvollziehbar dargestellt. Nach Möglichkeit stimmen wir feste Mitarbeitende und die ersten Termine mit Ihnen ab.",
   },
   {
     icon: HandHeart,
-    title: "Start der Betreuung",
-    text: "Ihre persönliche Pflege- oder Betreuungskraft stellt sich vor und die regelmäßige Versorgung beginnt – verlässlich, einfühlsam und in Ihrem Tempo.",
+    title: "Start der Unterstützung",
+    text: "Ihre persönliche Haushalts- oder Betreuungskraft stellt sich vor und die regelmäßige Unterstützung beginnt – verlässlich, einfühlsam und in Ihrem Tempo.",
   },
 ];
 
@@ -27,7 +27,7 @@ const Ablauf = () => {
 
   return (
     <>
-      <SEO title="So läuft es ab" description="In drei einfachen Schritten zu Ihrer persönlichen Pflege und Betreuung in Wittingen: kostenlose Beratung, individuelles Angebot, Start der Versorgung." />
+      <SEO title="So läuft es ab" description="In drei einfachen Schritten zu Ihrer persönlichen Haushaltshilfe in Wittingen: kostenlose Beratung, individuelles Angebot, Start der Unterstützung." />
       <section className="py-20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 fade-in-section">

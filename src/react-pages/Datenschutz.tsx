@@ -15,7 +15,7 @@ const Section = ({
 
 const Datenschutz = () => (
   <>
-    <SEO title="Datenschutz" description="Datenschutzerklärung der Positana Pflege Wittingen gemäß DSGVO." noindex />
+    <SEO title="Datenschutz" description="Datenschutzerklärung der Positana Haushaltshilfe Wittingen gemäß DSGVO." noindex />
     <section className="py-20">
       <div className="container mx-auto px-4 max-w-3xl">
         <h1 className="font-serif text-4xl md:text-5xl mb-3">Datenschutzerklärung</h1>

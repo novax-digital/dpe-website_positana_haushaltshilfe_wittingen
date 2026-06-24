@@ -1,9 +1,9 @@
 import type { BlogPost, JobListing } from "@/lib/supabase-schema";
 import { LANDING_PAGES, LOCATION_LANDING_PAGES, type LandingPage } from "@/lib/landing-pages";
 
-export const SITE_URL = "https://positana-pflege-wittingen.de";
-export const SITE_NAME = "Positana Pflege Wittingen";
-export const SITE_SHORT_NAME = "Positana Pflege";
+export const SITE_URL = "https://positana-haushaltshilfe-wittingen.de";
+export const SITE_NAME = "Positana Haushaltshilfe Wittingen";
+export const SITE_SHORT_NAME = "Positana Haushaltshilfe";
 export const SITE_LANGUAGE = "de-DE";
 export const SITE_LOCALE = "de_DE";
 export const SITE_LAST_UPDATED = "2026-06-24";
@@ -33,24 +33,20 @@ export const SERVICE_AREAS = LOCATION_LANDING_PAGES.map((page) => page.areaServe
 
 export const SERVICES = [
   {
-    name: "Grundpflege",
-    description: "Unterstützung bei Körperpflege, Mobilität, Ernährung und täglichen pflegerischen Aufgaben.",
-  },
-  {
-    name: "Behandlungspflege",
-    description: "Medizinische Pflege auf ärztliche Verordnung, zum Beispiel Medikamentengabe, Injektionen und Wundversorgung.",
-  },
-  {
     name: "Haushaltshilfe",
-    description: "Hauswirtschaftliche Unterstützung, Einkaufshilfe, Begleitung und Entlastung im Alltag.",
+    description: "Hauswirtschaftliche Unterstützung, Reinigung, Wäschepflege, Einkaufshilfe und Entlastung im Alltag.",
+  },
+  {
+    name: "Alltagsbegleitung",
+    description: "Begleitung, Betreuung, Gespräche, Spaziergänge und praktische Hilfe für Seniorinnen, Senioren und Angehörige.",
+  },
+  {
+    name: "Fahrdienste",
+    description: "Begleitung und Fahrten zu Arztterminen, Einkäufen, Therapien, Besuchen und wichtigen Wegen.",
   },
   {
     name: "Hausmeisterdienst",
     description: "Unterstützung bei Gartenpflege, Winterdienst, kleinen Reparaturen und weiteren Aufgaben rund ums Zuhause.",
-  },
-  {
-    name: "Alltagsbegleitung",
-    description: "Begleitung, Betreuung und praktische Hilfe für Seniorinnen, Senioren und Angehörige.",
   },
   {
     name: "Seniorenbetreuung",
@@ -65,7 +61,7 @@ export const ROUTE_LABELS: Record<string, string> = {
   "abrechnung": "Abrechnung",
   "faq": "FAQ",
   "ratgeber": "Ratgeber",
-  "pflege": "Pflege vor Ort",
+  "haushaltshilfe": "Haushaltshilfe vor Ort",
   "kontakt": "Kontakt",
   "karriere": "Karriere",
   "impressum": "Impressum",
@@ -82,9 +78,9 @@ export const PUBLIC_SEO_ROUTES = [
   {
     path: "/",
     label: "Startseite",
-    title: "Ambulante Pflege & Betreuung",
+    title: "Haushaltshilfe, Alltagsbegleitung & Fahrdienste",
     description:
-      "Ambulante Pflege, Grund- und Behandlungspflege, Haushaltshilfe und Alltagsbegleitung in Wittingen. Seit 1993.",
+      "Haushaltshilfe, Alltagsbegleitung, Fahrdienste und Hausmeisterdienst in Wittingen. Seit 1993.",
     changefreq: "weekly",
     priority: "1.0",
   },
@@ -93,7 +89,7 @@ export const PUBLIC_SEO_ROUTES = [
     label: "Leistungen",
     title: "Leistungen",
     description:
-      "Grundpflege, Behandlungspflege, Haushaltshilfe und Hausmeisterdienst in Wittingen und Umgebung.",
+      "Haushaltshilfe, Alltagsbegleitung, Fahrdienste und Hausmeisterdienst in Wittingen und Umgebung.",
     changefreq: "monthly",
     priority: "0.9",
   },
@@ -102,7 +98,7 @@ export const PUBLIC_SEO_ROUTES = [
     label: "Über uns",
     title: "Über uns",
     description:
-      "Positana Pflege begleitet Seniorinnen und Senioren in Wittingen seit 1993 mit ambulanter Pflege, Betreuung und festen Bezugspersonen.",
+      "Positana Haushaltshilfe begleitet Seniorinnen und Senioren in Wittingen seit 1993 mit Alltagshilfe, Begleitung und festen Bezugspersonen.",
     changefreq: "monthly",
     priority: "0.7",
   },
@@ -111,7 +107,7 @@ export const PUBLIC_SEO_ROUTES = [
     label: "Ablauf",
     title: "So läuft es ab",
     description:
-      "Von kostenloser Beratung über individuelles Pflegeangebot bis zum Start der Versorgung: So beginnt ambulante Pflege mit Positana Pflege Wittingen.",
+      "Von kostenloser Beratung über individuelles Angebot bis zum Start der Unterstützung: So beginnt Haushaltshilfe mit Positana Haushaltshilfe Wittingen.",
     changefreq: "monthly",
     priority: "0.7",
   },
@@ -120,16 +116,16 @@ export const PUBLIC_SEO_ROUTES = [
     label: "Abrechnung",
     title: "Abrechnung & Kosten",
     description:
-      "Pflegeleistungen über Pflegekasse und Krankenkasse abrechnen: Positana Pflege Wittingen berät zu Pflegesachleistungen und Entlastungsbetrag.",
+      "Haushaltshilfe über den Entlastungsbetrag abrechnen: Positana Haushaltshilfe Wittingen berät zu Pflegekasse, Kosten und direkter Abrechnung.",
     changefreq: "monthly",
     priority: "0.75",
   },
   {
     path: "/faq",
     label: "FAQ",
-    title: "FAQ zu Pflege in Wittingen",
+    title: "FAQ zu Haushaltshilfe in Wittingen",
     description:
-      "Antworten auf häufige Fragen zu Pflegegrad, ambulanter Pflege, Behandlungspflege und Kosten in Wittingen.",
+      "Antworten auf häufige Fragen zu Haushaltshilfe, Pflegegrad, Entlastungsbetrag und Kosten in Wittingen.",
     changefreq: "monthly",
     priority: "0.65",
   },
@@ -138,7 +134,7 @@ export const PUBLIC_SEO_ROUTES = [
     label: "Ratgeber",
     title: "Ratgeber",
     description:
-      "Ratgeberwissen zu Pflege, Entlastung, Alltag im Alter und Organisation der häuslichen Versorgung in Wittingen.",
+      "Ratgeberwissen zu Haushaltshilfe, Entlastung, Alltag im Alter und Organisation der Unterstützung in Wittingen.",
     changefreq: "weekly",
     priority: "0.7",
   },
@@ -147,7 +143,7 @@ export const PUBLIC_SEO_ROUTES = [
     label: "Kontakt",
     title: "Kontakt",
     description:
-      "Kostenlose Pflegeberatung in Wittingen anfragen: Positana Pflege telefonisch unter 05831 7978, per E-Mail oder Kontaktformular erreichen.",
+      "Kostenlose Beratung in Wittingen anfragen: Positana Haushaltshilfe telefonisch unter 05831 7978, per E-Mail oder Kontaktformular erreichen.",
     changefreq: "monthly",
     priority: "0.85",
   },
@@ -156,12 +152,12 @@ export const PUBLIC_SEO_ROUTES = [
     label: "Karriere",
     title: "Karriere",
     description:
-      "Pflegejobs bei Positana Pflege Wittingen: Stellen für Pflegefachkräfte, Pflegehilfskräfte und Alltagsbegleiterinnen und Alltagsbegleiter.",
+      "Jobs bei Positana Haushaltshilfe Wittingen: Stellen für Haushaltshilfen, Alltagsbegleiterinnen, Alltagsbegleiter und Fahrerinnen und Fahrer.",
     changefreq: "weekly",
     priority: "0.65",
   },
   ...LANDING_PAGES.map((page) => ({
-    path: `/pflege/${page.slug}`,
+    path: `/haushaltshilfe/${page.slug}`,
     label: page.breadcrumbLabel,
     title: page.seoTitle,
     description: page.description,
@@ -206,13 +202,13 @@ export const addressJsonLd = {
 
 export const organizationJsonLd = (imageUrl = absoluteUrl("/og-image.jpg")) => ({
   "@context": "https://schema.org",
-  "@type": "MedicalBusiness",
+  "@type": "LocalBusiness",
   "@id": ORGANIZATION_ID,
   name: SITE_NAME,
   legalName: "Häusliche Krankenpflegedienst Meike Wertig-Lietz GmbH",
   alternateName: SITE_SHORT_NAME,
   description:
-    "Ambulanter Pflegedienst in Wittingen: Grund- und Behandlungspflege, Haushaltshilfe sowie Alltagsbegleitung. Seit 1993.",
+    "Haushaltshilfe in Wittingen: Haushaltshilfe, Alltagsbegleitung, Fahrdienste und Hausmeisterdienst. Seit 1993.",
   url: SITE_URL,
   logo: absoluteUrl("/favicon.svg"),
   image: imageUrl,
@@ -241,20 +237,17 @@ export const organizationJsonLd = (imageUrl = absoluteUrl("/og-image.jpg")) => (
       availableLanguage: ["de"],
     },
   ],
-  medicalSpecialty: "Geriatric",
   knowsAbout: [
-    "Ambulante Pflege Wittingen",
-    "Grundpflege",
-    "Behandlungspflege",
     "Haushaltshilfe",
     "Alltagsbegleitung",
+    "Fahrdienste",
     "Hausmeisterdienst",
     "Pflegegrad",
     "Entlastungsbetrag",
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Pflege- und Betreuungsleistungen",
+    name: "Haushaltshilfe- und Betreuungsleistungen",
     itemListElement: SERVICES.map((service) => ({
       "@type": "Offer",
       itemOffered: {
@@ -287,8 +280,8 @@ export const serviceCatalogJsonLd = (canonicalUrl: string) => ({
   "@context": "https://schema.org",
   "@type": "OfferCatalog",
   "@id": `${canonicalUrl}#services`,
-  name: "Pflegeleistungen von Positana Pflege Wittingen",
-  description: "Ambulante Pflege- und Betreuungsleistungen in Wittingen und Umgebung.",
+  name: "Leistungen von Positana Haushaltshilfe Wittingen",
+  description: "Haushaltshilfe, Alltagsbegleitung, Fahrdienste und praktische Unterstützung in Wittingen und Umgebung.",
   itemListElement: SERVICES.map((service, index) => ({
     "@type": "Offer",
     position: index + 1,
@@ -308,28 +301,28 @@ export const serviceCatalogJsonLd = (canonicalUrl: string) => ({
 export const careProcessJsonLd = (canonicalUrl: string) => ({
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "@id": `${canonicalUrl}#pflege-ablauf`,
-  name: "So startet die Pflege durch Positana Pflege Wittingen",
-  description: "In drei Schritten von der kostenlosen Beratung bis zum Start der persönlichen Versorgung.",
+  "@id": `${canonicalUrl}#haushaltshilfe-ablauf`,
+  name: "So startet die Haushaltshilfe durch Positana Haushaltshilfe Wittingen",
+  description: "In drei Schritten von der kostenlosen Beratung bis zum Start der persönlichen Unterstützung.",
   totalTime: "P3D",
   step: [
     {
       "@type": "HowToStep",
       position: 1,
       name: "Kostenlose Beratung",
-      text: "Persönliches Gespräch zur Situation, zu Pflegegrad, Budget, Abrechnung und Entlastungsmöglichkeiten.",
+      text: "Persönliches Gespräch zur Situation, zu Pflegegrad, Entlastungsbetrag, Abrechnung und Entlastungsmöglichkeiten.",
     },
     {
       "@type": "HowToStep",
       position: 2,
       name: "Angebotserstellung",
-      text: "Individuelles Pflegeangebot mit transparent dargestellten Leistungen und ersten Terminen.",
+      text: "Individuelles Angebot mit transparent dargestellten Leistungen und ersten Terminen.",
     },
     {
       "@type": "HowToStep",
       position: 3,
-      name: "Start der Betreuung",
-      text: "Die persönliche Pflege- oder Betreuungskraft stellt sich vor und die Versorgung beginnt.",
+      name: "Start der Unterstützung",
+      text: "Die persönliche Haushalts- oder Betreuungskraft stellt sich vor und die Unterstützung beginnt.",
     },
   ],
 });
@@ -364,7 +357,7 @@ export const landingPageJsonLd = (page: LandingPage, canonicalUrl: string) => [
     areaServed: landingAreaServedJsonLd(page),
     audience: {
       "@type": "Audience",
-      audienceType: "Pflegebedürftige, Seniorinnen, Senioren und Angehörige",
+      audienceType: "Seniorinnen, Senioren, Menschen mit Pflegegrad und Angehörige",
     },
     availableChannel: {
       "@type": "ServiceChannel",
@@ -399,7 +392,7 @@ export const blogCollectionJsonLd = (posts: BlogPost[], canonicalUrl: string) =>
   "@type": "Blog",
   "@id": `${canonicalUrl}#blog`,
   name: "Ratgeber",
-  description: "Ratgeberwissen von Positana Pflege zu Pflege, Alltag im Alter und Entlastung in Wittingen.",
+  description: "Ratgeberwissen von Positana Haushaltshilfe zu Haushaltshilfe, Alltag im Alter und Entlastung in Wittingen.",
   url: canonicalUrl,
   inLanguage: SITE_LANGUAGE,
   publisher: {
@@ -469,8 +462,8 @@ export const blogPostJsonLd = (post: BlogPost, canonicalUrl: string, imageUrl = 
     "@id": ORGANIZATION_ID,
   },
   inLanguage: SITE_LANGUAGE,
-  articleSection: post.category || "Pflege-Ratgeber",
-  keywords: [post.category, "Pflege Wittingen", "Ambulante Pflege", "Seniorenbetreuung"].filter(Boolean),
+  articleSection: post.category || "Haushaltshilfe-Ratgeber",
+  keywords: [post.category, "Haushaltshilfe Wittingen", "Alltagsbegleitung", "Seniorenbetreuung"].filter(Boolean),
   ...(post.cover_image_alt ? { thumbnailUrl: blogImageUrl(post, imageUrl) } : {}),
   ...(post.reading_time_minutes ? { timeRequired: `PT${post.reading_time_minutes}M` } : {}),
   ...(wordCount(post.content) ? { wordCount: wordCount(post.content) } : {}),
@@ -498,7 +491,7 @@ export const jobPostingJsonLd = (job: JobListing) => ({
   "@context": "https://schema.org",
   "@type": "JobPosting",
   title: job.title,
-  description: job.description || `${job.title} bei Positana Pflege Wittingen.`,
+  description: job.description || `${job.title} bei Positana Haushaltshilfe Wittingen.`,
   datePosted: job.created_at,
   employmentType: normalizeEmploymentType(job.employment_type || ""),
   hiringOrganization: {

@@ -69,7 +69,7 @@ const LOCATION_AREAS: LocationArea[] = [
     priority: "0.82",
     nearby: ["Knesebeck", "Radenbeck", "Ohrdorf", "Glüsingen"],
     intro:
-      "Direkt in Wittingen ist schnelle Abstimmung besonders wichtig: kurze Wege, feste Ansprechpartner und Pflegeleistungen, die sich gut mit Arztterminen, Angehörigen und vertrauten Routinen verbinden lassen.",
+      "Direkt in Wittingen sind kurze Wege, verlässliche Zeiten und feste Ansprechpartner besonders wichtig. Wir stimmen Haushaltshilfe, Begleitung und Fahrdienste so ab, dass der Alltag zu Hause leichter wird.",
   },
   {
     name: "Knesebeck",
@@ -77,193 +77,138 @@ const LOCATION_AREAS: LocationArea[] = [
     priority: "0.78",
     nearby: ["Wittingen", "Eutzen", "Zasenbeck", "Oerrel"],
     intro:
-      "Als Ortsteil von Wittingen ist Knesebeck eng mit dem lokalen Versorgungsgebiet verbunden. Familien profitieren von persönlicher Beratung und planbarer Unterstützung im Alltag.",
+      "In Knesebeck unterstützen wir Seniorinnen, Senioren und Angehörige bei den Aufgaben, die im Alltag zu viel werden: Haushalt, Einkauf, Begleitung und praktische Entlastung.",
   },
   {
     name: "Hankensbüttel",
     slug: "hankensbuettel",
+    priority: "0.74",
     nearby: ["Wittingen", "Dedelstorf", "Obernholz", "Steinhorst"],
     intro:
-      "In Hankensbüttel und den umliegenden Orten zählt eine verlässliche Pflegeplanung, die ländliche Wege, Angehörige und vorhandene Hilfen sinnvoll zusammenbringt.",
+      "Für Hankensbüttel und umliegende Orte prüfen wir gemeinsam, welche Unterstützung planbar möglich ist und wie Entlastungsleistungen sinnvoll eingesetzt werden können.",
   },
   {
     name: "Wesendorf",
     slug: "wesendorf",
     nearby: ["Wahrenholz", "Ummern", "Groß Oesingen", "Schönewörde"],
     intro:
-      "In Wesendorf entsteht Pflege oft aus mehreren kleinen Unterstützungsbedarfen. Wir klären gemeinsam, welche Hilfe wirklich entlastet und im Alltag gut funktioniert.",
+      "In Wesendorf entsteht Unterstützungsbedarf oft schrittweise. Wir helfen, Haushalt, Termine und Begleitung im Alltag frühzeitig gut zu organisieren.",
   },
   {
     name: "Groß Oesingen",
     slug: "gross-oesingen",
     nearby: ["Wesendorf", "Ummern", "Hankensbüttel", "Wahrenholz"],
     intro:
-      "Für Groß Oesingen planen wir Pflege so, dass Versorgung, Haushaltsunterstützung und Angehörigenentlastung möglichst gut zusammenpassen.",
+      "Für Groß Oesingen planen wir Haushaltshilfe und Alltagsbegleitung so, dass Angehörige entlastet werden und Kundinnen und Kunden möglichst selbstständig zu Hause bleiben können.",
   },
   {
     name: "Wahrenholz",
     slug: "wahrenholz",
     nearby: ["Wesendorf", "Schönewörde", "Betzhorn", "Teichgut"],
     intro:
-      "In Wahrenholz unterstützen wir Familien dabei, Pflegebedarf früh zu sortieren und eine Versorgung aufzubauen, die Sicherheit gibt, ohne Selbstständigkeit unnötig einzuschränken.",
+      "In Wahrenholz geht es häufig um verlässliche Hilfe im Haushalt, regelmäßige Einkäufe und Begleitung zu Terminen. Wir beraten persönlich zu Bedarf und Abrechnung.",
   },
   {
     name: "Dedelstorf",
     slug: "dedelstorf",
     nearby: ["Hankensbüttel", "Obernholz", "Steinhorst", "Wittingen"],
     intro:
-      "Rund um Dedelstorf ist gute Organisation entscheidend. Wir besprechen, welche Einsätze realistisch, sinnvoll und für Pflegebedürftige wie Angehörige zuverlässig planbar sind.",
+      "Rund um Dedelstorf zählt eine realistische Einsatzplanung. Wir besprechen, welche hauswirtschaftliche Unterstützung und Begleitung im Einzelfall möglich ist.",
   },
   {
     name: "Obernholz",
     slug: "obernholz",
     nearby: ["Hankensbüttel", "Sprakensehl", "Steinhorst", "Dedelstorf"],
     intro:
-      "In Obernholz geht es häufig um flexible Unterstützung über mehrere kleine Ortsteile hinweg. Wir prüfen Bedarf, Wege und mögliche Einsatzzeiten persönlich.",
-  },
-  {
-    name: "Steinhorst",
-    slug: "steinhorst",
-    nearby: ["Hankensbüttel", "Dedelstorf", "Obernholz", "Sprakensehl"],
-    intro:
-      "Für Steinhorst stimmen wir Pflegeleistungen eng mit der häuslichen Situation ab: vom ersten Beratungsgespräch bis zur regelmäßigen Entlastung im Alltag.",
-  },
-  {
-    name: "Sprakensehl",
-    slug: "sprakensehl",
-    nearby: ["Bokel", "Behren", "Obernholz", "Wittingen"],
-    intro:
-      "In Sprakensehl und Umgebung ist ambulante Pflege besonders dann hilfreich, wenn Angehörige Entlastung brauchen oder nach einem Krankenhausaufenthalt kurzfristig Unterstützung nötig wird.",
-  },
-  {
-    name: "Schönewörde",
-    slug: "schoenewoerde",
-    nearby: ["Wahrenholz", "Wesendorf", "Oerrel", "Wittingen"],
-    intro:
-      "Für Schönewörde verbinden wir persönliche Beratung mit alltagsnaher Pflegeplanung, damit Unterstützung zu Wohnort, Gewohnheiten und Familie passt.",
+      "In Obernholz und den Ortsteilen unterstützen wir dort, wo Haus, Garten, Einkäufe oder Wege zu Terminen im Alltag zunehmend belasten.",
   },
   {
     name: "Brome",
     slug: "brome",
     nearby: ["Tülau", "Parsau", "Rühen", "Ehra-Lessien"],
     intro:
-      "In Brome ist eine klare Abstimmung mit Angehörigen und bestehenden Routinen wichtig. Wir beraten, welche Pflegeleistungen zu Hause Sicherheit und Entlastung schaffen.",
-  },
-  {
-    name: "Tülau",
-    slug: "tuelau",
-    nearby: ["Brome", "Voitze", "Rühen", "Parsau"],
-    intro:
-      "Für Tülau prüfen wir gemeinsam, welche Unterstützung im Haushalt, bei der Grundpflege oder bei medizinischen Verordnungen sinnvoll möglich ist.",
-  },
-  {
-    name: "Ehra-Lessien",
-    slug: "ehra-lessien",
-    nearby: ["Brome", "Boitzenhagen", "Wittingen", "Tülau"],
-    intro:
-      "In Ehra-Lessien kann ambulante Pflege helfen, vertraute Abläufe zu erhalten und Angehörige durch feste Absprachen spürbar zu entlasten.",
-  },
-  {
-    name: "Rühen",
-    slug: "ruehen",
-    nearby: ["Brome", "Parsau", "Tülau", "Brechtorf"],
-    intro:
-      "Für Rühen klären wir im Gespräch, wie Pflegebedarf, ärztliche Verordnungen, Haushaltsunterstützung und Angehörigenorganisation sinnvoll zusammengeführt werden.",
-  },
-  {
-    name: "Parsau",
-    slug: "parsau",
-    nearby: ["Brome", "Rühen", "Tülau", "Ehra-Lessien"],
-    intro:
-      "In Parsau steht häufig die Frage im Mittelpunkt, wie Pflege zu Hause verlässlich organisiert werden kann, ohne vertraute Selbstständigkeit vorschnell aufzugeben.",
-  },
-  {
-    name: "Sassenburg",
-    slug: "sassenburg",
-    nearby: ["Westerbeck", "Dannenbüttel", "Triangel", "Neudorf-Platendorf"],
-    intro:
-      "In Sassenburg und den Ortsteilen ist eine passende Einsatzplanung wichtig. Wir prüfen im Beratungsgespräch Bedarf, Wege und mögliche Versorgungszeiten.",
+      "Für Brome stimmen wir im Gespräch ab, ob Haushaltshilfe, Fahrdienste oder Alltagsbegleitung aktuell verfügbar und passend planbar sind.",
   },
   {
     name: "Gifhorn",
     slug: "gifhorn",
     nearby: ["Gamsen", "Kästorf", "Wilsche", "Sassenburg"],
     intro:
-      "Für Gifhorn stimmen wir im Einzelfall ab, welche Pflegeleistungen und Einsatzzeiten möglich sind. Wichtig ist eine realistische Planung, die langfristig verlässlich bleibt.",
+      "Für Gifhorn prüfen wir im Einzelfall, welche Leistungen möglich sind. Wichtig ist eine klare Abstimmung zu Bedarf, Fahrwegen und regelmäßigen Einsatzzeiten.",
   },
 ];
 
 const commonLocationSituations = [
-  "ein Pflegegrad wurde bewilligt oder soll beantragt werden",
-  "nach einem Krankenhausaufenthalt wird kurzfristig Hilfe benötigt",
-  "Angehörige brauchen planbare Entlastung im Alltag",
-  "medizinische Maßnahmen sollen sicher zu Hause durchgeführt werden",
-  "die Wohnung soll trotz Pflegebedarf vertrauter Lebensmittelpunkt bleiben",
+  "Haushalt, Einkauf oder Wäsche werden zunehmend anstrengend",
+  "Angehörige brauchen regelmäßige und planbare Entlastung",
+  "der Entlastungsbetrag nach § 45b SGB XI soll sinnvoll genutzt werden",
+  "Termine, Einkäufe oder Besuche sind ohne Begleitung unsicher",
+  "das Zuhause soll vertrauter Lebensmittelpunkt bleiben",
 ];
 
 const createLocationPage = (area: LocationArea): LandingPage => ({
   kind: "location",
-  slug: `ambulante-pflege-${area.slug}`,
-  title: `Ambulante Pflege in ${area.name}`,
-  seoTitle: `Ambulante Pflege ${area.name} | Positana Pflege Wittingen`,
-  description: `Ambulante Pflege in ${area.name} und Umgebung: Grundpflege, Behandlungspflege, Haushaltshilfe und Alltagsbegleitung. Positana Pflege Wittingen berät persönlich.`,
-  breadcrumbLabel: `Ambulante Pflege ${area.name}`,
-  h1: `Ambulante Pflege in ${area.name}`,
-  eyebrow: "Pflege vor Ort",
-  lead: `Wenn Pflege zu Hause in ${area.name} nötig wird, unterstützt Positana Pflege Wittingen mit persönlicher Beratung, verlässlicher Organisation und Leistungen, die zum Alltag der Familie passen.`,
+  slug: `haushaltshilfe-${area.slug}`,
+  title: `Haushaltshilfe in ${area.name}`,
+  seoTitle: `Haushaltshilfe ${area.name} | Positana Haushaltshilfe Wittingen`,
+  description: `Haushaltshilfe in ${area.name} und Umgebung: Reinigung, Einkaufshilfe, Alltagsbegleitung, Fahrdienste und Abrechnung über Entlastungsleistungen.`,
+  breadcrumbLabel: `Haushaltshilfe ${area.name}`,
+  h1: `Haushaltshilfe in ${area.name}`,
+  eyebrow: "Haushaltshilfe vor Ort",
+  lead: `Wenn der Alltag in ${area.name} Unterstützung braucht, hilft Positana Haushaltshilfe Wittingen mit zuverlässiger Haushaltshilfe, Begleitung und persönlicher Beratung zur Abrechnung.`,
   intro: area.intro,
   areaServed: area.name,
-  serviceType: "Ambulante Pflege",
-  primaryKeyword: `Ambulante Pflege ${area.name}`,
+  serviceType: "Haushaltshilfe",
+  primaryKeyword: `Haushaltshilfe ${area.name}`,
   keywords: [
-    `Ambulante Pflege ${area.name}`,
-    `Pflegedienst ${area.name}`,
-    `Pflege zu Hause ${area.name}`,
-    `Grundpflege ${area.name}`,
-    `Behandlungspflege ${area.name}`,
     `Haushaltshilfe ${area.name}`,
+    `Alltagsbegleitung ${area.name}`,
+    `Fahrdienst ${area.name}`,
+    `Seniorenbetreuung ${area.name}`,
+    `Entlastungsbetrag ${area.name}`,
+    `Positana Haushaltshilfe ${area.name}`,
   ],
-  highlights: [`Beratung für ${area.name} und Umgebung`, "Grundpflege und Behandlungspflege", "Entlastung für pflegende Angehörige"],
+  highlights: [`Beratung für ${area.name} und Umgebung`, "Haushalt, Einkauf und Begleitung", "Direkte Abrechnung mit Pflegekassen"],
   sections: [
     {
-      title: `Pflege zu Hause in ${area.name}`,
-      body: `Wir schauen gemeinsam, welche Unterstützung im Alltag wirklich gebraucht wird: Hilfe bei der Körperpflege, medizinische Behandlungspflege nach ärztlicher Verordnung, Haushaltshilfe, Begleitung oder Entlastung für Angehörige. Dabei geht es nicht um starre Pakete, sondern um einen Pflegeplan, der zur Wohnsituation in ${area.name} passt.`,
+      title: `Unterstützung zu Hause in ${area.name}`,
+      body: `Wir schauen gemeinsam, welche Aufgaben im Alltag wirklich entlasten: Reinigung, Wäsche, Einkäufe, Mahlzeiten, Botengänge, Begleitung zu Terminen oder Gesellschaft im Alltag. Die Unterstützung wird nicht als starres Paket geplant, sondern passend zur Wohnsituation in ${area.name}.`,
       items: [
-        "persönliche Einschätzung des Pflegebedarfs",
-        "feste Absprachen zu Zeiten, Umfang und Zuständigkeiten",
-        "transparente Beratung zu Pflegekasse, Krankenkasse und Eigenanteilen",
+        "persönliche Einschätzung des Unterstützungsbedarfs",
+        "feste Absprachen zu Zeiten, Umfang und Aufgaben",
+        "transparente Beratung zu Pflegekasse, Entlastungsbetrag und Eigenanteilen",
       ],
     },
     {
-      title: "Leistungen, die den Alltag stabilisieren",
+      title: "Mehr Sicherheit und Entlastung",
       body:
-        "Viele Familien merken zuerst an kleinen Dingen, dass Unterstützung nötig wird: Medikamente werden vergessen, Körperpflege fällt schwerer oder Wege im Haushalt werden unsicher. In solchen Situationen kann ambulante Pflege früh entlasten, ohne die Selbstständigkeit unnötig einzuschränken.",
+        "Oft sind es kleine Dinge, die den Alltag schwer machen: volle Einkaufstaschen, Wäsche, Fenster, Wege zu Arztterminen oder fehlende Gesellschaft. Regelmäßige Hilfe schafft Struktur und nimmt Angehörigen spürbar Druck.",
       items: [
-        "Grundpflege, Mobilität und Hilfe beim An- und Auskleiden",
-        "Medikamentengabe, Kompressionsstrümpfe, Messungen und Wundversorgung nach Verordnung",
-        "hauswirtschaftliche Hilfe, Betreuung und Alltagsbegleitung",
+        "hauswirtschaftliche Hilfe und Wäschepflege",
+        "Einkäufe, Botengänge und Fahrdienste",
+        "Alltagsbegleitung, Gespräche und Spaziergänge",
       ],
     },
     {
       title: `Versorgung im Raum ${area.name} planen`,
-      body: `Zum Einzugsgebiet gehören je nach Kapazität auch Orte wie ${toTextList(area.nearby)}. Wir prüfen im Gespräch, welche Einsätze sinnvoll und realistisch möglich sind. So entsteht eine Versorgung, die für Pflegebedürftige, Angehörige und Mitarbeitende verlässlich bleibt.`,
+      body: `Zum möglichen Einzugsgebiet gehören je nach Kapazität auch Orte wie ${toTextList(area.nearby)}. Wir prüfen im Gespräch, welche Einsätze sinnvoll und verlässlich möglich sind.`,
     },
   ],
   situations: commonLocationSituations,
   faqs: [
     {
-      question: `Kommt Positana Pflege nach ${area.name}?`,
-      answer: `Wir versorgen Menschen im Raum Wittingen und im Landkreis Gifhorn. Für ${area.name} prüfen wir im Beratungsgespräch die aktuelle Kapazität, die benötigten Leistungen und die gewünschten Einsatzzeiten.`,
+      question: `Kommt Positana Haushaltshilfe nach ${area.name}?`,
+      answer: `Wir unterstützen Menschen im Raum Wittingen und im Landkreis Gifhorn. Für ${area.name} prüfen wir im Beratungsgespräch die aktuelle Kapazität, den gewünschten Umfang und passende Einsatzzeiten.`,
     },
     {
-      question: `Welche Pflegeleistungen sind in ${area.name} möglich?`,
+      question: `Welche Leistungen sind in ${area.name} möglich?`,
       answer:
-        "Möglich sind je nach Bedarf Grundpflege, Behandlungspflege auf ärztliche Verordnung, Haushaltshilfe, Alltagsbegleitung, Hausmeisterdienst und Entlastungsleistungen für Angehörige.",
+        "Möglich sind je nach Bedarf Haushaltshilfe, Alltagsbegleitung, Fahrdienste, Einkaufshilfe und praktische Unterstützung rund ums Zuhause.",
     },
     {
-      question: `Wie startet die Pflegeberatung für ${area.name}?`,
+      question: "Kann über die Pflegekasse abgerechnet werden?",
       answer:
-        "Sie erreichen uns telefonisch oder über das Kontaktformular. Wir klären die Situation, vorhandene Pflegegrade, ärztliche Verordnungen und die nächsten Schritte für eine passende Versorgung.",
+        "Bei vorhandenem Pflegegrad kann häufig der Entlastungsbetrag nach § 45b SGB XI genutzt werden. Wir beraten, welche Möglichkeiten in Ihrer Situation bestehen.",
     },
   ],
   priority: area.priority ?? "0.72",
@@ -271,227 +216,137 @@ const createLocationPage = (area: LocationArea): LandingPage => ({
 
 const SERVICE_PAGE_TEMPLATES: ServicePageTemplate[] = [
   {
-    slug: "grundpflege",
-    title: "Grundpflege",
-    serviceType: "Grundpflege",
-    lead: "Grundpflege unterstützt bei Körperpflege, Mobilität, Ernährung und den täglichen Routinen, die zu Hause Sicherheit und Würde geben.",
+    slug: "haushaltshilfe-senioren",
+    title: "Haushaltshilfe",
+    serviceType: "Haushaltshilfe",
+    lead: "Haushaltshilfe entlastet bei den täglichen Aufgaben, die Kraft kosten und trotzdem erledigt werden müssen.",
     intro:
-      "Wenn alltägliche Pflegeaufgaben schwerer fallen, hilft eine klar abgestimmte Grundpflege. Wir achten auf Respekt, Ruhe und feste Absprachen, damit Unterstützung nicht fremd wirkt, sondern entlastet.",
-    highlights: ["Körperpflege und Mobilität", "Hilfe beim An- und Auskleiden", "Pflegeplan nach Bedarf"],
+      "Wir übernehmen hauswirtschaftliche Aufgaben zuverlässig und respektvoll, damit das eigene Zuhause gepflegt, sicher und vertraut bleibt.",
+    highlights: ["Reinigung und Wäschepflege", "Einkauf und Botengänge", "Mahlzeiten und Ordnung"],
     sections: [
       {
-        title: "Unterstützung bei täglichen Routinen",
+        title: "Praktische Hilfe im Haushalt",
         body:
-          "Grundpflege umfasst die Hilfen, die den Alltag direkt berühren. Dazu gehören Körperpflege, Ankleiden, Mobilität, Ernährung und Orientierung im Tagesablauf.",
-        items: ["Waschen, Duschen und persönliche Hygiene", "Hilfe beim Aufstehen, Gehen und Lagern", "Unterstützung bei Mahlzeiten und Tagesstruktur"],
+          "Wir stimmen mit Ihnen ab, welche Aufgaben regelmäßig oder zeitweise übernommen werden sollen. Dabei geht es immer um konkrete Entlastung im Alltag.",
+        items: ["Wohnungsreinigung und Fenster", "Wäsche waschen, bügeln und zusammenlegen", "Einkäufe planen und erledigen"],
       },
       {
-        title: "Würde und Selbstständigkeit erhalten",
+        title: "So selbstständig wie möglich",
         body:
-          "Gute Grundpflege nimmt nicht mehr ab als nötig. Wir schauen, was selbst möglich bleibt, wo Hilfe Sicherheit schafft und wie Angehörige sinnvoll eingebunden werden können.",
+          "Gute Haushaltshilfe nimmt nicht mehr ab als nötig. Wer mitmachen möchte, kann eingebunden bleiben; wer Ruhe braucht, darf sich verlassen.",
       },
       {
-        title: "Abrechnung und Pflegegrad klären",
+        title: "Abrechnung transparent klären",
         body:
-          "Viele Leistungen der Grundpflege können bei Pflegegrad über Pflegesachleistungen abgerechnet werden. Wir beraten transparent, welche Möglichkeiten bestehen.",
+          "Bei Pflegegrad kann der Entlastungsbetrag genutzt werden. Wir erklären, welche Leistungen möglich sind und wie die direkte Abrechnung funktioniert.",
       },
     ],
     situations: [
-      "Körperpflege oder Ankleiden fallen zunehmend schwer",
-      "Mobilität in der Wohnung wird unsicher",
-      "nach Krankheit oder Krankenhausaufenthalt wird Hilfe benötigt",
-      "Angehörige können die tägliche Pflege nicht dauerhaft allein leisten",
+      "Reinigung, Wäsche oder Einkauf werden körperlich zu schwer",
+      "nach Krankheit oder Krankenhausaufenthalt wird zeitweise Hilfe benötigt",
+      "Angehörige können den Haushalt nicht dauerhaft mittragen",
+      "regelmäßige Unterstützung soll den Alltag stabilisieren",
     ],
     faqs: [
       {
-        question: "Was gehört zur Grundpflege?",
+        question: "Was gehört zur Haushaltshilfe?",
         answer:
-          "Zur Grundpflege gehören unter anderem Hilfe bei Körperpflege, Mobilität, Ernährung, An- und Auskleiden sowie alltagsnahe pflegerische Unterstützung.",
-      },
-      {
-        question: "Kann Grundpflege über die Pflegekasse abgerechnet werden?",
-        answer:
-          "Bei vorhandenem Pflegegrad können Pflegesachleistungen genutzt werden. Wir beraten, welcher Umfang möglich ist und wie die Abrechnung organisiert wird.",
-      },
-    ],
-  },
-  {
-    slug: "behandlungspflege",
-    title: "Behandlungspflege",
-    serviceType: "Behandlungspflege",
-    lead: "Behandlungspflege bringt medizinische Versorgung auf ärztliche Verordnung sicher nach Hause.",
-    intro:
-      "Wenn Medikamente, Verbände, Messungen oder andere medizinische Maßnahmen regelmäßig nötig sind, sorgt Behandlungspflege für fachgerechte Durchführung und klare Rückmeldung an Angehörige und Arztpraxis.",
-    highlights: ["Ärztlich verordnete Pflege", "Medikamente und Injektionen", "Wundversorgung und Messungen"],
-    sections: [
-      {
-        title: "Medizinische Pflege zu Hause",
-        body:
-          "Behandlungspflege wird durch eine Ärztin oder einen Arzt verordnet und durch Pflegefachkräfte umgesetzt. Ziel ist, medizinische Maßnahmen sicher in den Alltag zu integrieren.",
-        items: ["Medikamentengabe und Injektionen", "Wundversorgung und Verbandwechsel", "Blutdruck- und Blutzuckermessung"],
-      },
-      {
-        title: "Sorgfältige Abstimmung",
-        body:
-          "Wir achten auf klare Dokumentation, feste Absprachen und eine verlässliche Kommunikation, damit Angehörige und behandelnde Praxen den Überblick behalten.",
-      },
-      {
-        title: "Krankenkasse und Verordnung",
-        body:
-          "Behandlungspflege wird in der Regel über eine ärztliche Verordnung und die Krankenkasse organisiert. Wir unterstützen bei den nächsten Schritten.",
-      },
-    ],
-    situations: [
-      "Medikamente sollen regelmäßig und sicher gegeben werden",
-      "Wunden oder Verbände müssen fachgerecht versorgt werden",
-      "Kompressionsstrümpfe oder Messungen sind verordnet",
-      "nach einer Entlassung aus dem Krankenhaus wird medizinische Pflege benötigt",
-    ],
-    faqs: [
-      {
-        question: "Was ist Behandlungspflege?",
-        answer:
-          "Behandlungspflege umfasst medizinische Maßnahmen auf ärztliche Verordnung, zum Beispiel Medikamentengabe, Injektionen, Messungen, Kompressionsversorgung oder Wundversorgung.",
-      },
-      {
-        question: "Wer übernimmt die Kosten der Behandlungspflege?",
-        answer:
-          "Bei genehmigter ärztlicher Verordnung erfolgt die Abrechnung in der Regel über die Krankenkasse. Wir erklären den Ablauf im Beratungsgespräch.",
-      },
-    ],
-  },
-  {
-    slug: "haushaltshilfe-alltagsbegleitung",
-    title: "Haushaltshilfe und Alltagsbegleitung",
-    serviceType: "Haushaltshilfe und Alltagsbegleitung",
-    lead: "Haushaltshilfe und Alltagsbegleitung entlasten dort, wo kleine Aufgaben im Alltag plötzlich groß werden.",
-    intro:
-      "Nicht jeder Unterstützungsbedarf ist medizinisch. Oft geht es um Einkauf, Ordnung, Begleitung, Gespräche und eine verlässliche Person im Alltag.",
-    highlights: ["Hilfe im Haushalt", "Begleitung und Betreuung", "Entlastungsbetrag nutzbar"],
-    sections: [
-      {
-        title: "Praktische Hilfe im Alltag",
-        body:
-          "Hauswirtschaftliche Unterstützung kann dazu beitragen, dass Menschen länger selbstständig zu Hause leben. Wir stimmen ab, welche Aufgaben wirklich entlasten.",
-        items: ["Einkauf, Botengänge und einfache Haushaltsaufgaben", "Begleitung zu Terminen oder Spaziergängen", "Betreuung, Aktivierung und Orientierung im Alltag"],
-      },
-      {
-        title: "Entlastung für Angehörige",
-        body:
-          "Wenn Angehörige Arbeit, Familie und Pflege vereinbaren müssen, schaffen feste Unterstützungszeiten Planbarkeit. Das schützt vor Überlastung und gibt mehr Ruhe in der Beziehung.",
-      },
-      {
-        title: "Finanzierung über Entlastungsleistungen",
-        body:
-          "Bei Pflegegrad kann der Entlastungsbetrag für anerkannte Angebote genutzt werden. Wir beraten, welche Leistungen passend sind und wie die Abrechnung funktioniert.",
-      },
-    ],
-    situations: [
-      "Haushalt und Einkauf werden zu viel",
-      "Angehörige benötigen regelmäßige Entlastung",
-      "Demenz oder Unsicherheit erfordert Begleitung",
-      "der Entlastungsbetrag soll sinnvoll genutzt werden",
-    ],
-    faqs: [
-      {
-        question: "Kann der Entlastungsbetrag genutzt werden?",
-        answer:
-          "Bei Pflegegrad kann der monatliche Entlastungsbetrag für anerkannte Entlastungsleistungen eingesetzt werden. Wir prüfen gemeinsam, was möglich ist.",
+          "Zur Haushaltshilfe gehören je nach Absprache Reinigung, Wäschepflege, Einkaufen, Botengänge, leichte Gartenarbeit, Müllentsorgung und weitere hauswirtschaftliche Aufgaben.",
       },
       {
         question: "Ist Haushaltshilfe auch ohne Pflegegrad möglich?",
         answer:
-          "Ja, Unterstützung kann auch privat vereinbart werden. Mit Pflegegrad bestehen zusätzliche Finanzierungsmöglichkeiten.",
+          "Ja, Unterstützung kann auch privat vereinbart werden. Mit Pflegegrad bestehen zusätzliche Finanzierungsmöglichkeiten über Entlastungsleistungen.",
       },
     ],
   },
   {
-    slug: "verhinderungspflege",
-    title: "Verhinderungspflege",
-    serviceType: "Verhinderungspflege",
-    lead: "Verhinderungspflege springt ein, wenn pflegende Angehörige Urlaub, Termine oder einfach eine Auszeit brauchen.",
+    slug: "alltagsbegleitung",
+    title: "Alltagsbegleitung",
+    serviceType: "Alltagsbegleitung",
+    lead: "Alltagsbegleitung schenkt Zeit, Aufmerksamkeit und Sicherheit, wenn Wege oder Tage allein schwerer werden.",
     intro:
-      "Pflege zu Hause funktioniert oft durch Angehörige. Damit diese Unterstützung langfristig tragfähig bleibt, braucht es planbare Vertretung und verlässliche Entlastung.",
-    highlights: ["Vertretung für Angehörige", "Planbare Auszeiten", "Beratung zur Kostenübernahme"],
+      "Manchmal braucht es vor allem jemanden an der Seite: für Gespräche, Spaziergänge, Termine, Erinnerungen und kleine Aktivitäten.",
+    highlights: ["Gesellschaft und Gespräche", "Begleitung zu Terminen", "Aktivierung im Alltag"],
     sections: [
       {
-        title: "Entlastung, wenn Angehörige ausfallen",
+        title: "Zeit und Orientierung",
         body:
-          "Verhinderungspflege kann genutzt werden, wenn die private Pflegeperson vorübergehend verhindert ist. Wir besprechen, welcher Umfang gebraucht wird und wie Einsätze geplant werden können.",
-        items: ["Urlaub, Krankheit oder Termine der Pflegeperson", "stundenweise Entlastung im Alltag", "Unterstützung bei Grundpflege, Betreuung und Haushalt"],
+          "Unsere Alltagsbegleitung unterstützt dort, wo Einsamkeit, Unsicherheit oder fehlende Mobilität den Alltag einschränken.",
+        items: ["gemeinsame Spaziergänge", "Vorlesen, Gespräche und kleine Aktivitäten", "Erinnerungspflege und Gedächtnistraining"],
       },
       {
-        title: "Planung ohne Druck",
+        title: "Termine sicher wahrnehmen",
         body:
-          "Je früher Verhinderungspflege geplant wird, desto besser lassen sich Zeiten, Bedarf und Kapazitäten abstimmen. Auch kurzfristige Situationen prüfen wir persönlich.",
+          "Wir begleiten zu Arztterminen, Behörden, Apotheken oder Besuchen und achten darauf, dass Wege ruhig und verlässlich ablaufen.",
       },
       {
-        title: "Anspruch und Abrechnung klären",
+        title: "Entlastung für Angehörige",
         body:
-          "Die Voraussetzungen hängen unter anderem vom Pflegegrad und der bisherigen Pflege ab. Wir helfen, die Möglichkeiten mit der Pflegekasse zu sortieren.",
+          "Regelmäßige Begleitung gibt Angehörigen planbare Zeitfenster und ihren Liebsten eine vertraute Person im Alltag.",
       },
     ],
     situations: [
-      "pflegende Angehörige brauchen Urlaub oder Erholung",
-      "Termine, Krankheit oder Arbeit verhindern die private Pflege",
-      "stundenweise Entlastung soll regelmäßig möglich sein",
-      "eine vertraute Versorgung soll zu Hause weiterlaufen",
+      "Termine außerhalb des Hauses lösen Unsicherheit aus",
+      "Angehörige wünschen regelmäßige Gesellschaft und Aktivierung",
+      "Spaziergänge oder Besuche sollen wieder möglich werden",
+      "Demenz oder Vergesslichkeit erfordert ruhige Begleitung",
     ],
     faqs: [
       {
-        question: "Wann kann Verhinderungspflege genutzt werden?",
+        question: "Was macht eine Alltagsbegleitung?",
         answer:
-          "Verhinderungspflege kommt infrage, wenn eine private Pflegeperson vorübergehend verhindert ist. Die genauen Voraussetzungen klären wir gemeinsam mit Blick auf Pflegegrad und Pflegekasse.",
+          "Sie begleitet im Alltag, leistet Gesellschaft, unterstützt bei Terminen, Spaziergängen, Aktivitäten und hilft dabei, Struktur und Sicherheit zu erhalten.",
       },
       {
-        question: "Ist Verhinderungspflege auch stundenweise möglich?",
+        question: "Kann Alltagsbegleitung mit Haushaltshilfe kombiniert werden?",
         answer:
-          "Ja, häufig wird Verhinderungspflege stundenweise genutzt, damit Angehörige Termine wahrnehmen oder regelmäßige Pausen einplanen können.",
+          "Ja, häufig ist eine Kombination sinnvoll. Wir stimmen die Aufgaben so ab, dass sie zur Situation und zu den vorhandenen Budgets passen.",
       },
     ],
   },
   {
-    slug: "pflegeberatung-pflegegrad",
-    title: "Pflegeberatung und Pflegegrad",
-    serviceType: "Pflegeberatung",
-    lead: "Pflegeberatung hilft, Pflegegrad, Leistungen, Abrechnung und nächste Schritte verständlich zu sortieren.",
+    slug: "fahrdienste",
+    title: "Fahrdienste",
+    serviceType: "Fahrdienste",
+    lead: "Fahrdienste helfen, mobil zu bleiben, auch wenn eigene Wege unsicher oder nicht mehr allein möglich sind.",
     intro:
-      "Wenn Pflegebedarf neu entsteht, tauchen viele Fragen gleichzeitig auf. Wir helfen, die Situation einzuordnen und eine Versorgung zu planen, die fachlich und finanziell nachvollziehbar ist.",
-    highlights: ["Pflegegrad verstehen", "Leistungen sortieren", "Nächste Schritte planen"],
+      "Wir begleiten Kundinnen und Kunden sicher zu Arztterminen, Einkäufen, Therapien, Besuchen und anderen wichtigen Wegen.",
+    highlights: ["Arzt- und Therapiefahrten", "Einkaufsfahrten", "Begleitung vor Ort"],
     sections: [
       {
-        title: "Orientierung am Anfang",
+        title: "Sicher ankommen",
         body:
-          "Wir besprechen die aktuelle Situation, vorhandene Einschränkungen, ärztliche Unterlagen, Angehörigenrolle und mögliche Leistungen. So entsteht ein klarer erster Plan.",
-        items: ["Einschätzung des Unterstützungsbedarfs", "Vorbereitung auf Pflegegrad und Begutachtung", "Beratung zu Pflegekasse, Krankenkasse und Eigenanteilen"],
+          "Unser Fahrdienst ist mehr als eine Fahrt von A nach B. Auf Wunsch begleiten wir bis zur Anmeldung, warten nach Absprache und unterstützen beim sicheren Heimweg.",
+        items: ["Fahrten zu Arztterminen", "Fahrten zu Therapien und Reha", "Besuche bei Familie und Freunden"],
       },
       {
-        title: "Leistungen passend kombinieren",
+        title: "Mobilität im Alltag erhalten",
         body:
-          "Grundpflege, Behandlungspflege, Haushaltshilfe, Entlastungsbetrag und Verhinderungspflege greifen je nach Situation ineinander. Wir erklären, was wofür gedacht ist.",
+          "Regelmäßige Wege zum Einkauf, zur Apotheke oder zu sozialen Kontakten helfen, Selbstständigkeit und Teilhabe zu bewahren.",
       },
       {
-        title: "Sicherheit für Angehörige",
+        title: "Planung und Abrechnung",
         body:
-          "Angehörige müssen nicht alles allein entscheiden. Ein Beratungsgespräch schafft Überblick und hilft, realistische Unterstützung zu organisieren.",
+          "Wir klären im Vorfeld Strecke, Zeitbedarf und mögliche Abrechnungswege. So gibt es keine Überraschungen.",
       },
     ],
     situations: [
-      "ein Pflegegrad soll beantragt oder neu bewertet werden",
-      "nach einer Diagnose ist unklar, welche Hilfe gebraucht wird",
-      "Angehörige möchten Pflege und Beruf besser vereinbaren",
-      "Kosten, Kassenleistungen und Eigenanteile sollen transparent werden",
+      "Arzttermine sollen nicht allein wahrgenommen werden",
+      "Einkäufe oder Apothekengänge sind ohne Auto schwierig",
+      "Angehörige können Fahrten nicht regelmäßig übernehmen",
+      "soziale Besuche sollen wieder besser möglich werden",
     ],
     faqs: [
       {
-        question: "Hilft Positana Pflege beim Pflegegrad?",
+        question: "Sind Fahrdienste auch mit Begleitung möglich?",
         answer:
-          "Wir beraten, welche Informationen wichtig sind, wie der Bedarf beschrieben werden kann und welche Leistungen nach Bewilligung eines Pflegegrads infrage kommen.",
+          "Ja, auf Wunsch begleiten wir nicht nur während der Fahrt, sondern unterstützen auch vor Ort, zum Beispiel bei Arztterminen oder Einkäufen.",
       },
       {
-        question: "Ist eine erste Pflegeberatung unverbindlich?",
+        question: "Muss ich regelmäßig buchen?",
         answer:
-          "Ja, im ersten Gespräch sortieren wir die Situation und erklären mögliche nächste Schritte. Daraus entsteht noch keine automatische Verpflichtung.",
+          "Nein. Fahrdienste können je nach Kapazität regelmäßig oder für einzelne Termine abgestimmt werden.",
       },
     ],
   },
@@ -499,26 +354,26 @@ const SERVICE_PAGE_TEMPLATES: ServicePageTemplate[] = [
     slug: "hausmeisterdienst",
     title: "Hausmeisterdienst",
     serviceType: "Hausmeisterdienst",
-    lead: "Der Hausmeisterdienst entlastet bei Aufgaben rund um Haus, Garten und Winterdienst, die im Alter oder bei Pflegebedarf schwerer fallen.",
+    lead: "Der Hausmeisterdienst entlastet bei Aufgaben rund um Haus, Garten und Winterdienst.",
     intro:
-      "Ein sicheres Zuhause braucht manchmal mehr als Pflege im engeren Sinn. Wenn Garten, kleine Reparaturen oder Wege im Winter zur Belastung werden, kann praktische Hilfe viel Ruhe schaffen.",
+      "Wenn Garten, kleine Reparaturen, Möbel oder Wege im Winter zur Belastung werden, schafft praktische Hilfe Ruhe und Sicherheit.",
     highlights: ["Garten und Winterdienst", "Kleine Reparaturen", "Sicheres Wohnumfeld"],
     sections: [
       {
         title: "Hilfe rund ums Zuhause",
         body:
-          "Wir unterstützen bei praktischen Aufgaben, die körperlich anstrengend sind oder im Alltag liegen bleiben. Ziel ist ein gepflegtes und möglichst sicheres Wohnumfeld.",
+          "Wir unterstützen bei praktischen Aufgaben, die körperlich anstrengend sind oder im Alltag liegen bleiben.",
         items: ["Gartenpflege, Rasen und Laub", "Winterdienst und Wege freihalten", "kleine Reparaturen, Möbel umstellen und Entrümpelung"],
       },
       {
         title: "Entlastung für Seniorinnen und Senioren",
         body:
-          "Viele Menschen möchten zu Hause wohnen bleiben, obwohl Haus und Grundstück zunehmend Arbeit machen. Der Hausmeisterdienst kann dabei helfen, diese Belastung zu reduzieren.",
+          "Viele Menschen möchten zu Hause wohnen bleiben, obwohl Haus und Grundstück zunehmend Arbeit machen. Der Hausmeisterdienst reduziert diese Belastung.",
       },
       {
-        title: "Mit Pflegeleistungen kombinierbar",
+        title: "Mit Alltagshilfe kombinierbar",
         body:
-          "Hausmeisterdienst, Haushaltshilfe und Pflegeleistungen können je nach Bedarf zusammen gedacht werden. Wir beraten, welche Unterstützung sinnvoll ist.",
+          "Hausmeisterdienst, Haushaltshilfe, Fahrdienste und Alltagsbegleitung können je nach Bedarf zusammen gedacht werden.",
       },
     ],
     situations: [
@@ -534,9 +389,9 @@ const SERVICE_PAGE_TEMPLATES: ServicePageTemplate[] = [
           "Möglich sind je nach Absprache Gartenpflege, Winterdienst, kleine Reparaturen, Möbel umstellen, Entrümpelungen und weitere praktische Hilfen rund ums Zuhause.",
       },
       {
-        question: "Kann der Hausmeisterdienst mit Pflege kombiniert werden?",
+        question: "Kann der Hausmeisterdienst mit Haushaltshilfe kombiniert werden?",
         answer:
-          "Ja, wir stimmen praktische Unterstützung und pflegerische Leistungen so ab, dass sie zur häuslichen Situation passen.",
+          "Ja, wir stimmen praktische Unterstützung so ab, dass sie zur häuslichen Situation passt.",
       },
     ],
     priority: "0.74",
@@ -547,11 +402,11 @@ const createServicePage = (service: ServicePageTemplate): LandingPage => ({
   kind: "service",
   slug: `${service.slug}-wittingen`,
   title: `${service.title} in Wittingen`,
-  seoTitle: `${service.title} Wittingen | Positana Pflege Wittingen`,
-  description: `${service.title} in Wittingen und Umgebung: Positana Pflege Wittingen berät persönlich zu Bedarf, Leistungen, Abrechnung und Entlastung im Alltag.`,
+  seoTitle: `${service.title} Wittingen | Positana Haushaltshilfe Wittingen`,
+  description: `${service.title} in Wittingen und Umgebung: Positana Haushaltshilfe Wittingen berät persönlich zu Bedarf, Abrechnung und Entlastung im Alltag.`,
   breadcrumbLabel: `${service.title} Wittingen`,
   h1: `${service.title} in Wittingen`,
-  eyebrow: "Pflegeleistung",
+  eyebrow: "Leistung",
   lead: service.lead,
   intro: service.intro,
   areaServed: "Wittingen und Umgebung",
@@ -560,9 +415,9 @@ const createServicePage = (service: ServicePageTemplate): LandingPage => ({
   keywords: [
     `${service.title} Wittingen`,
     `${service.serviceType} Wittingen`,
-    `Pflegedienst Wittingen ${service.title}`,
-    "Ambulante Pflege Wittingen",
-    "Positana Pflege Wittingen",
+    `Positana Haushaltshilfe ${service.title}`,
+    "Haushaltshilfe Wittingen",
+    "Alltagsbegleitung Wittingen",
   ],
   highlights: service.highlights,
   sections: service.sections,

@@ -7,22 +7,22 @@ const UeberUns = () => {
 
   return (
     <>
-      <SEO title="Über uns" description="Positana Pflege – seit 1993 Ihr verlässlicher Partner für Senioren in Wittingen. Erfahren Sie mehr über unser Team und unsere Werte." />
+      <SEO title="Über uns" description="Positana Haushaltshilfe - seit 1993 Ihr verlässlicher Partner für Senioren in Wittingen. Erfahren Sie mehr über unser Team und unsere Werte." />
       <section className="py-20">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center mb-16 fade-in-section">
           <h1 className="font-serif text-4xl md:text-5xl mb-6">Über uns</h1>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            Die Häusliche Krankenpflegedienst Meike Wertig-Lietz GmbH ist ein regional verwurzeltes Unternehmen mit Sitz in Wittingen. Seit 1993 stehen wir für Kompetenz, Menschlichkeit und Verlässlichkeit in der Pflegebranche.
+            Positana Haushaltshilfe steht seit 1993 für fürsorgliche Unterstützung im Alltag. Was als kleine Initiative begann, ist heute ein verlässlicher Partner für Familien in der Region Wittingen.
           </p>
         </div>
 
         <div className="max-w-3xl mx-auto mb-20 fade-in-section space-y-6">
           <p className="text-lg leading-relaxed">
-            In Wittingen betreiben wir eine eigenständig agierende Filiale „Positana Pflege Wittingen“, deren Leitung und Mitarbeitende vor Ort wohnhaft sind und die Region bestens kennen. Mit großem Engagement und Empathie begleiten sie Seniorinnen und Senioren zuverlässig durch ihr Leben.
+            In Wittingen arbeiten ortsansässige Mitarbeitende für Seniorinnen, Senioren und Menschen mit Pflegegrad. Sie kennen die Region, die Wege und die Menschen, die hier zu Hause sind.
           </p>
           <p className="text-lg leading-relaxed text-muted-foreground">
-            Unser Ziel ist es, Senioren und Menschen mit Pflegegrad darin zu unterstützen, den Alltag so angenehm und selbstbestimmt wie möglich zu erleben. Dabei legen wir größten Wert auf die Wünsche, Vorlieben und Bedürfnisse unserer Kunden. Ihre Privatsphäre diskret zu behandeln, ist für uns selbstverständlich.
+            Unser Ziel ist es, Menschen so zu unterstützen, dass sie ihren Alltag angenehm, sicher und selbstbestimmt erleben können. Dabei legen wir großen Wert auf Wünsche, Vorlieben und Diskretion.
           </p>
         </div>
 

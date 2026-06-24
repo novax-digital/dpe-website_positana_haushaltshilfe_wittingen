@@ -6,32 +6,32 @@ import FAQ from "@/react-pages/FAQ";
 
 const faqs = [
   {
-    q: "Welche Pflegeleistungen bieten Sie an?",
-    a: "Wir bieten ein umfassendes Spektrum an Pflege- und Betreuungsleistungen: Grundpflege (z. B. Körperpflege, Mobilisation), Behandlungspflege (z. B. Medikamentengabe, Wundversorgung, Injektionen), Haushaltshilfe und Alltagsbegleitung. Gerne stellen wir Ihnen ein individuelles Pflegekonzept zusammen.",
+    q: "Welche Leistungen bieten Sie an?",
+    a: "Wir unterstützen im Haushalt, bei Einkäufen, Wäsche, Ordnung, Botengängen, Alltagsbegleitung, Fahrdiensten und praktischen Aufgaben rund ums Zuhause. Gemeinsam stimmen wir ab, welche Hilfe wirklich entlastet.",
   },
   {
     q: "Entstehen für mich Kosten?",
-    a: "Die meisten unserer Leistungen rechnen wir direkt mit Ihrer Pflegekasse oder Krankenkasse ab. Je nach Pflegegrad stehen Ihnen Pflegesachleistungen (§ 36 SGB XI) und der Entlastungsbetrag (§ 45b SGB XI) zu. In vielen Fällen entstehen damit keine oder nur geringe Eigenkosten. Wir beraten Sie transparent zu Ihren individuellen Ansprüchen.",
+    a: "Bei vorhandenem Pflegegrad kann häufig der Entlastungsbetrag nach § 45b SGB XI genutzt werden. Viele Leistungen rechnen wir direkt mit der Pflegekasse ab. Falls Eigenanteile entstehen, besprechen wir diese transparent vor Beginn.",
   },
   {
     q: "Brauche ich einen Pflegegrad?",
-    a: "Für viele Leistungen ist ein Pflegegrad Voraussetzung. Falls Sie noch keinen haben, unterstützen wir Sie gerne bei der Antragstellung und bereiten Sie auf den Begutachtungstermin durch den Medizinischen Dienst (MD) vor. Behandlungspflege auf ärztliche Verordnung sowie Selbstzahler-Leistungen sind auch ohne Pflegegrad möglich.",
+    a: "Für die Abrechnung über Entlastungsleistungen ist ein Pflegegrad Voraussetzung. Haushaltshilfe und Begleitung können aber auch privat vereinbart werden. Wir erklären im Gespräch, welche Möglichkeit zu Ihrer Situation passt.",
   },
   {
-    q: "Wie schnell kann die Pflege starten?",
-    a: "Nach einem ersten Beratungsgespräch - gerne bei Ihnen zu Hause - erstellen wir zeitnah ein individuelles Pflegeangebot. In dringenden Fällen, z. B. nach einem Krankenhausaufenthalt, kann die Versorgung oft innerhalb weniger Tage beginnen. Rufen Sie uns einfach an, wir finden gemeinsam eine schnelle Lösung.",
+    q: "Wie schnell kann die Unterstützung starten?",
+    a: "Nach einem ersten Beratungsgespräch erstellen wir zeitnah ein individuelles Angebot. Der Start hängt vom gewünschten Umfang, den Einsatzzeiten und der aktuellen Kapazität ab.",
   },
   {
-    q: "Bekomme ich immer die gleiche Pflegekraft?",
-    a: "Ja, feste Bezugspflegekräfte sind uns sehr wichtig. Vertrauen, Kontinuität und persönliche Nähe sind die Basis guter Pflege. Bei Urlaub oder Krankheit sorgen wir innerhalb unseres Teams für eine zuverlässige und gut eingearbeitete Vertretung.",
+    q: "Bekomme ich möglichst die gleiche Person?",
+    a: "Ja, feste Bezugspersonen sind uns wichtig. Vertrauen und Kontinuität machen Alltagshilfe leichter. Bei Urlaub oder Krankheit sorgen wir nach Möglichkeit für eine gut eingearbeitete Vertretung.",
   },
   {
-    q: "Was ist der Unterschied zwischen Grund- und Behandlungspflege?",
-    a: "Grundpflege (SGB XI) umfasst Körperpflege, Ernährung und Mobilität und wird über die Pflegekasse abgerechnet. Behandlungspflege (SGB V) umfasst medizinische Tätigkeiten wie Medikamentengabe, Injektionen, Verbandswechsel oder Kompressionstherapie - sie wird vom Arzt verordnet und über die Krankenkasse abgerechnet.",
+    q: "Welche Leistungen werden von der Pflegekasse übernommen?",
+    a: "Unsere Leistungen können insbesondere über den Entlastungsbetrag (§ 45b SGB XI) und je nach Situation über Verhinderungspflege (§ 39 SGB XI) abgerechnet werden. Dazu gehören Haushaltshilfe, Alltagsbegleitung und Fahrdienste.",
   },
   {
-    q: "Können Angehörige die Pflege für ihre Eltern organisieren?",
-    a: "Selbstverständlich. Viele Anfragen kommen von Töchtern, Söhnen oder Partnern, die sich um eine gute Versorgung ihrer Liebsten kümmern. Wir nehmen uns Zeit für ein ausführliches Gespräch, beraten zu Pflegegraden und Leistungen und entlasten Sie bei allen organisatorischen Schritten.",
+    q: "Können Angehörige die Hilfe für ihre Eltern organisieren?",
+    a: "Selbstverständlich. Viele Anfragen kommen von Töchtern, Söhnen oder Partnern. Wir nehmen uns Zeit, klären Bedarf, Pflegegrad, Abrechnung und stimmen die nächsten Schritte gemeinsam ab.",
   },
 ];
 
@@ -50,8 +50,8 @@ const faqJsonLd = {
 ---
 
 <BaseLayout
-  title="FAQ zu Pflege in Wittingen"
-  description="Antworten auf häufige Fragen zu Pflege, Pflegegrad, Behandlungspflege und Abrechnung in Wittingen. Positana Pflege klärt auf."
+  title="FAQ zu Haushaltshilfe in Wittingen"
+  description="Antworten auf häufige Fragen zu Haushaltshilfe, Pflegegrad, Entlastungsbetrag und Abrechnung in Wittingen. Positana klärt auf."
   jsonLd={faqJsonLd}
 >
   <PublicLayout currentPath={Astro.url.pathname}>

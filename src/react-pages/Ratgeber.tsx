@@ -6,7 +6,7 @@ import type { BlogPost } from "@/lib/supabase-schema";
 const categoryColors: Record<string, string> = {
   "Alltag im Alter": "bg-primary/10 text-primary",
   "Entlastung für Angehörige": "bg-accent/10 text-accent",
-  "Pflege & Organisation": "bg-muted text-foreground",
+  "Haushalt & Organisation": "bg-muted text-foreground",
 };
 
 const formatDate = (value?: string | null) => {
@@ -22,11 +22,11 @@ const formatDate = (value?: string | null) => {
 };
 
 const coverImage = (article: BlogPost) => article.cover_image_url || "/og-image.jpg";
-const coverAlt = (article: BlogPost) => article.cover_image_alt || `${article.title} - Positana Pflege Wittingen`;
+const coverAlt = (article: BlogPost) => article.cover_image_alt || `${article.title} - Positana Haushaltshilfe Wittingen`;
 
 const ArticleMeta = ({ article }: { article: BlogPost }) => (
   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
-    <span>{article.author_name || "Positana Pflege Team"}</span>
+    <span>{article.author_name || "Positana Haushaltshilfe Team"}</span>
     {article.published_at && (
       <>
         <span aria-hidden="true">·</span>
@@ -48,13 +48,13 @@ const Ratgeber = ({ articles = [] }: { articles?: BlogPost[] }) => {
 
   return (
     <>
-      <SEO title="Ratgeber" description="Tipps und Wissen rund um Pflege, Entlastung und Alltag im Alter. Der Ratgeber von Positana Pflege Wittingen." />
+      <SEO title="Ratgeber" description="Tipps und Wissen rund um Haushaltshilfe, Entlastung und Alltag im Alter. Der Ratgeber von Positana Haushaltshilfe Wittingen." />
       <section className="py-20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 fade-in-section">
           <h1 className="font-serif text-4xl md:text-5xl mb-4">Ratgeber</h1>
           <p className="text-muted-foreground text-lg max-w-xl mx-auto">
-            Wissen, Tipps und Erfahrungen rund um Pflege, Alltag und Entlastung.
+            Wissen, Tipps und Erfahrungen rund um Haushaltshilfe, Alltag und Entlastung.
           </p>
         </div>
 

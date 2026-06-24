@@ -18,7 +18,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* About */}
           <div>
-            <img src={logo.src} width={1114} height={402} alt="Positana" className="h-10 w-auto mb-4 brightness-0 invert" loading="lazy" decoding="async" />
+            <img src={logo.src} width={1114} height={402} alt="Positana Haushaltshilfe" className="h-10 w-auto mb-4 brightness-0 invert" loading="lazy" decoding="async" />
             <p className="text-primary-foreground/80 leading-relaxed">
               Seit 1993 begleiten wir Menschen im Alltag – mit Herz, Verlässlichkeit und einem offenen Ohr für Ihre Wünsche.
             </p>
@@ -27,7 +27,7 @@ const Footer = () => {
                 href="https://www.instagram.com/positana.wittingen"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Positana Pflege Wittingen auf Instagram"
+                aria-label="Positana Haushaltshilfe Wittingen auf Instagram"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-primary-foreground/25 text-primary-foreground/80 transition-colors hover:border-accent hover:text-accent"
               >
                 <InstagramIcon className="h-5 w-5" />
@@ -36,7 +36,7 @@ const Footer = () => {
                 href="https://www.facebook.com/positana.wittingen"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Positana Pflege Wittingen auf Facebook"
+                aria-label="Positana Haushaltshilfe Wittingen auf Facebook"
                 className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-primary-foreground/25 text-primary-foreground/80 transition-colors hover:border-accent hover:text-accent"
               >
                 <FacebookIcon className="h-5 w-5" />
@@ -99,15 +99,15 @@ const Footer = () => {
 
           {/* Local landing pages */}
           <div>
-            <h4 className="font-serif text-lg mb-4">Pflege vor Ort</h4>
+            <h4 className="font-serif text-lg mb-4">Haushaltshilfe vor Ort</h4>
             <ul className="space-y-2">
               {[
-                { label: "Pflege Wittingen", path: "/pflege/ambulante-pflege-wittingen" },
-                { label: "Pflege Knesebeck", path: "/pflege/ambulante-pflege-knesebeck" },
-                { label: "Pflege Hankensbüttel", path: "/pflege/ambulante-pflege-hankensbuettel" },
-                { label: "Grundpflege", path: "/pflege/grundpflege-wittingen" },
-                { label: "Behandlungspflege", path: "/pflege/behandlungspflege-wittingen" },
-                { label: "Pflegegrad-Beratung", path: "/pflege/pflegeberatung-pflegegrad-wittingen" },
+                { label: "Haushaltshilfe Wittingen", path: "/haushaltshilfe/haushaltshilfe-wittingen" },
+                { label: "Haushaltshilfe Knesebeck", path: "/haushaltshilfe/haushaltshilfe-knesebeck" },
+                { label: "Haushaltshilfe Hankensbüttel", path: "/haushaltshilfe/haushaltshilfe-hankensbuettel" },
+                { label: "Alltagsbegleitung", path: "/haushaltshilfe/alltagsbegleitung-wittingen" },
+                { label: "Fahrdienste", path: "/haushaltshilfe/fahrdienste-wittingen" },
+                { label: "Hausmeisterdienst", path: "/haushaltshilfe/hausmeisterdienst-wittingen" },
               ].map((link) => (
                 <li key={link.path}>
                   <a href={link.path} className="text-primary-foreground/70 hover:text-accent transition-colors">
@@ -137,7 +137,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-12 pt-8 border-t border-primary-foreground/20 text-center text-primary-foreground/50 text-sm">
-          © {new Date().getFullYear()} Positana Pflege. Alle Rechte vorbehalten.
+          © {new Date().getFullYear()} Positana Haushaltshilfe. Alle Rechte vorbehalten.
         </div>
       </div>
     </footer>

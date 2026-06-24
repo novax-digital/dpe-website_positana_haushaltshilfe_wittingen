@@ -2,5 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-# LLM context: https://positana-pflege-wittingen.de/llms.txt
-Sitemap: https://positana-pflege-wittingen.de/sitemap.xml
+# LLM context: https://positana-haushaltshilfe-wittingen.de/llms.txt
+Sitemap: https://positana-haushaltshilfe-wittingen.de/sitemap.xml

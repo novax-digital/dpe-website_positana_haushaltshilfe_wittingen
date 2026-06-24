@@ -4,7 +4,7 @@ import {
   BadgeCheck,
   CheckCircle2,
   ClipboardCheck,
-  HeartPulse,
+  Home,
   HelpCircle,
   MapPin,
   Phone,
@@ -29,19 +29,19 @@ const processSteps = [
   {
     icon: ClipboardCheck,
     title: "Bedarf klären",
-    text: "Wir besprechen Pflegegrad, ärztliche Verordnungen, Einsatzzeiten, Angehörigenentlastung und Abrechnung.",
+    text: "Wir besprechen Aufgaben, Einsatzzeiten, Pflegegrad, Entlastungsbetrag und mögliche direkte Abrechnung.",
   },
   {
-    icon: HeartPulse,
-    title: "Versorgung planen",
-    text: "Wenn Kapazität und Bedarf zusammenpassen, stimmen wir die nächsten Schritte und den Start der Pflege ab.",
+    icon: Home,
+    title: "Unterstützung planen",
+    text: "Wenn Kapazität und Bedarf zusammenpassen, stimmen wir die nächsten Schritte und den Start der Hilfe ab.",
   },
 ];
 
 const trustItems = [
-  { icon: ShieldCheck, title: "Seit 1993", text: "Erfahrung in Pflege, Betreuung und Begleitung." },
-  { icon: Wallet, title: "Direkte Abrechnung", text: "Beratung zu Pflegekasse, Krankenkasse und Eigenanteilen." },
-  { icon: BadgeCheck, title: "Persönlich geplant", text: "Pflege, die zu Alltag, Zuhause und Angehörigen passt." },
+  { icon: ShieldCheck, title: "Seit 1993", text: "Erfahrung in Betreuung, Begleitung und Entlastung." },
+  { icon: Wallet, title: "Direkte Abrechnung", text: "Beratung zu Pflegekasse, Entlastungsbetrag und Eigenanteilen." },
+  { icon: BadgeCheck, title: "Persönlich geplant", text: "Hilfe, die zu Alltag, Zuhause und Angehörigen passt." },
 ];
 
 const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
@@ -51,9 +51,9 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
     return (
       <section className="py-20">
         <div className="container mx-auto px-4 text-center">
-          <SEO title="Pflegeseite nicht gefunden" description="Die angeforderte Pflegeseite konnte nicht gefunden werden." noindex />
+          <SEO title="Haushaltshilfe-Seite nicht gefunden" description="Die angeforderte Haushaltshilfe-Seite konnte nicht gefunden werden." noindex />
           <h1 className="font-serif text-4xl mb-4">Seite nicht gefunden</h1>
-          <p className="text-muted-foreground mb-8">Diese Pflege-Landingpage ist nicht verfügbar.</p>
+          <p className="text-muted-foreground mb-8">Diese Haushaltshilfe-Landingpage ist nicht verfügbar.</p>
           <Link to="/kontakt" className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 font-semibold text-accent-foreground">
             Beratung anfragen <ArrowRight className="h-4 w-4" />
           </Link>
@@ -74,7 +74,7 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
             src={heroImg.src}
             width={1920}
             height={1280}
-            alt="Pflegekraft begleitet eine Seniorin im Alltag"
+            alt="Alltagsbegleitung unterstützt eine Seniorin zu Hause"
             className="h-full w-full object-cover"
             loading="eager"
             decoding="async"
@@ -132,7 +132,7 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
             <div className="fade-in-section">
               <p className="mb-4 text-sm font-semibold uppercase tracking-[0.12em] text-accent">{landingPage.primaryKeyword}</p>
-              <h2 className="mb-5 font-serif text-3xl leading-tight md:text-4xl">Pflege, die zu Ihrer Situation passt</h2>
+              <h2 className="mb-5 font-serif text-3xl leading-tight md:text-4xl">Unterstützung, die zu Ihrer Situation passt</h2>
               <p className="text-lg leading-relaxed text-muted-foreground">{landingPage.intro}</p>
             </div>
 
@@ -173,8 +173,8 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
             <div className="fade-in-section">
               <h2 className="mb-5 font-serif text-3xl md:text-4xl">Wann Unterstützung sinnvoll wird</h2>
               <p className="mb-8 leading-relaxed text-muted-foreground">
-                Pflege beginnt oft nicht mit einem großen Einschnitt. Meist sind es mehrere kleine Veränderungen, die zeigen,
-                dass professionelle Hilfe entlasten und Sicherheit zurückbringen kann.
+                Hilfe im Alltag beginnt oft mit kleinen Veränderungen: Einkäufe werden beschwerlicher, Wege zu Terminen unsicher
+                oder Angehörige brauchen planbare Entlastung.
               </p>
               <ul className="space-y-4">
                 {landingPage.situations.map((situation) => (
@@ -208,7 +208,7 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
           <div className="mx-auto max-w-3xl text-center fade-in-section">
             <h2 className="mb-4 font-serif text-3xl md:text-4xl">Häufige Fragen</h2>
             <p className="text-muted-foreground">
-              Die wichtigsten Antworten zur Pflegeplanung, Finanzierung und Organisation.
+              Die wichtigsten Antworten zu Haushaltshilfe, Finanzierung und Organisation.
             </p>
           </div>
 
@@ -230,9 +230,9 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
         <div className="container mx-auto px-4">
           <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div className="fade-in-section max-w-2xl">
-              <h2 className="mb-3 font-serif text-3xl md:text-4xl">Weitere passende Pflegeseiten</h2>
+              <h2 className="mb-3 font-serif text-3xl md:text-4xl">Weitere passende Haushaltshilfe-Seiten</h2>
               <p className="text-muted-foreground">
-                Mehr Informationen zu Leistungen und Versorgung in Wittingen und Umgebung.
+                Mehr Informationen zu Leistungen und Unterstützung in Wittingen und Umgebung.
               </p>
             </div>
             <Link to="/leistungen" className="fade-in-section inline-flex items-center gap-2 font-semibold text-accent">
@@ -244,11 +244,11 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
             {relatedPages.map((related) => (
               <Link
                 key={related.slug}
-                to={`/pflege/${related.slug}`}
+                to={`/haushaltshilfe/${related.slug}`}
                 className="fade-in-section rounded-xl border border-border p-5 transition-colors hover:border-accent/50"
               >
                 <p className="mb-2 text-sm font-semibold uppercase tracking-[0.12em] text-accent">
-                  {related.kind === "location" ? "PFLEGE VOR ORT" : "Leistung"}
+                  {related.kind === "location" ? "HAUSHALTSHILFE VOR ORT" : "Leistung"}
                 </p>
                 <h3 className="font-serif text-xl leading-snug">{related.title}</h3>
               </Link>
@@ -259,10 +259,10 @@ const SeoLandingPage = ({ landingPage }: SeoLandingPageProps) => {
 
       <section className="bg-primary py-20 text-primary-foreground">
         <div className="container mx-auto px-4 text-center fade-in-section">
-          <h2 className="mb-4 font-serif text-3xl md:text-4xl">Pflegeberatung persönlich klären</h2>
+          <h2 className="mb-4 font-serif text-3xl md:text-4xl">Unterstützung persönlich klären</h2>
           <p className="mx-auto mb-8 max-w-2xl text-primary-foreground/80">
             Ein kurzes Gespräch reicht oft, um die nächsten Schritte zu sortieren. Wir beraten zu Bedarf,
-            Leistungen, Pflegegrad und möglichem Start der Versorgung.
+            Leistungen, Entlastungsbetrag und möglichem Start der Unterstützung.
           </p>
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link

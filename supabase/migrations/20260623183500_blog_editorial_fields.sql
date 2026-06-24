@@ -1,5 +1,5 @@
 ALTER TABLE public.blog_posts
-  ADD COLUMN IF NOT EXISTS author_name TEXT NOT NULL DEFAULT 'Positana Pflege Team',
+  ADD COLUMN IF NOT EXISTS author_name TEXT NOT NULL DEFAULT 'Positana Haushaltshilfe Team',
   ADD COLUMN IF NOT EXISTS cover_image_url TEXT,
   ADD COLUMN IF NOT EXISTS cover_image_alt TEXT,
   ADD COLUMN IF NOT EXISTS reading_time_minutes INTEGER NOT NULL DEFAULT 1;

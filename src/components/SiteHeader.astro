@@ -16,12 +16,10 @@ const navLinks = [
     label: "Leistungen",
     path: "/leistungen",
     children: [
-      { label: "Grundpflege", path: "/pflege/grundpflege-wittingen" },
-      { label: "Behandlungspflege", path: "/pflege/behandlungspflege-wittingen" },
-      { label: "Haushaltshilfe", path: "/pflege/haushaltshilfe-alltagsbegleitung-wittingen" },
-      { label: "Verhinderungspflege", path: "/pflege/verhinderungspflege-wittingen" },
-      { label: "Hausmeisterdienst", path: "/pflege/hausmeisterdienst-wittingen" },
-      { label: "Pflege vor Ort", path: "/pflege/ambulante-pflege-wittingen" },
+      { label: "Haushaltshilfe", path: "/haushaltshilfe/haushaltshilfe-wittingen" },
+      { label: "Alltagsbegleitung", path: "/haushaltshilfe/alltagsbegleitung-wittingen" },
+      { label: "Fahrdienste", path: "/haushaltshilfe/fahrdienste-wittingen" },
+      { label: "Hausmeisterdienst", path: "/haushaltshilfe/hausmeisterdienst-wittingen" },
     ],
   },
   { label: "Ablauf", path: "/ablauf" },
@@ -56,19 +54,19 @@ const siteUrls = {
       <div class="flex items-center gap-4">
         <div class="flex items-center gap-1.5 text-muted-foreground">
           <MapPin className="h-3.5 w-3.5" />
-          <a href={siteUrls.hildesheim.pflege} class="rounded-full px-2 py-0.5 transition-colors hover:text-foreground">
+          <a href={siteUrls.hildesheim.haushaltshilfe} class="rounded-full px-2 py-0.5 transition-colors hover:text-foreground">
             Hildesheim
           </a>
-          <a href={siteUrls.wittingen.pflege} class="rounded-full bg-primary px-2 py-0.5 text-primary-foreground transition-colors">
+          <a href={siteUrls.wittingen.haushaltshilfe} class="rounded-full bg-primary px-2 py-0.5 text-primary-foreground transition-colors">
             Wittingen
           </a>
         </div>
         <div class="hidden items-center gap-1.5 border-l border-border pl-4 text-muted-foreground sm:flex">
           <Briefcase className="h-3.5 w-3.5" />
-          <a href={siteUrls.wittingen.haushaltshilfe} class="rounded-full px-2 py-0.5 transition-colors hover:text-foreground">
+          <a href={siteUrls.wittingen.haushaltshilfe} class="rounded-full bg-primary px-2 py-0.5 text-primary-foreground transition-colors">
             Haushaltshilfe
           </a>
-          <a href={siteUrls.wittingen.pflege} class="rounded-full bg-primary px-2 py-0.5 text-primary-foreground transition-colors">
+          <a href={siteUrls.wittingen.pflege} class="rounded-full px-2 py-0.5 transition-colors hover:text-foreground">
             Pflege
           </a>
         </div>
@@ -82,7 +80,7 @@ const siteUrls = {
 
   <div class="container mx-auto flex items-center justify-between px-4 py-3">
     <a href="/" class="shrink-0">
-      <img src={logo.src} width={1114} height={402} alt="Positana Pflege" class="h-10 w-auto md:h-12" decoding="async" />
+      <img src={logo.src} width={1114} height={402} alt="Positana Haushaltshilfe" class="h-10 w-auto md:h-12" decoding="async" />
     </a>
 
     <nav class="hidden items-center gap-6 lg:flex" aria-label="Hauptnavigation">

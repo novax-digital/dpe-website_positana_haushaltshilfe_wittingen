@@ -264,7 +264,7 @@ export const AdminLogin = () => {
       <form onSubmit={handleSubmit} className="w-full max-w-sm space-y-5" autoComplete="off">
         <div className="text-center">
           <h1 className="font-serif text-3xl mb-2">Admin-Login</h1>
-          <p className="text-sm text-muted-foreground">Positana Pflege Wittingen</p>
+          <p className="text-sm text-muted-foreground">Positana Haushaltshilfe Wittingen</p>
         </div>
         <Message notice={notice} />
         <div className="space-y-2">
@@ -596,7 +596,7 @@ const BlogEditor = ({ id }: { id: string }) => {
   const [form, setForm] = useState({
     title: "",
     slug: "",
-    author_name: "Positana Pflege Team",
+    author_name: "Positana Haushaltshilfe Team",
     excerpt: "",
     content: "",
     category: "Alltag im Alter",
@@ -621,7 +621,7 @@ const BlogEditor = ({ id }: { id: string }) => {
       setForm({
         title: data.title,
         slug: data.slug,
-        author_name: data.author_name ?? "Positana Pflege Team",
+        author_name: data.author_name ?? "Positana Haushaltshilfe Team",
         excerpt: data.excerpt ?? "",
         content: data.content ?? "",
         category: data.category,
@@ -653,7 +653,7 @@ const BlogEditor = ({ id }: { id: string }) => {
       excerpt: form.excerpt.trim() || null,
       content: form.content,
       category: form.category,
-      author_name: form.author_name.trim() || "Positana Pflege Team",
+      author_name: form.author_name.trim() || "Positana Haushaltshilfe Team",
       cover_image_url: form.cover_image_url.trim() || null,
       cover_image_alt: form.cover_image_alt.trim() || (form.cover_image_url ? form.title.trim() : null),
       reading_time_minutes: estimateReadingTime(form.content),
@@ -707,7 +707,7 @@ const BlogEditor = ({ id }: { id: string }) => {
     setForm((current) => ({
       ...current,
       cover_image_url: data.publicUrl,
-      cover_image_alt: current.cover_image_alt || current.title || "Ratgeberbild Positana Pflege Wittingen",
+      cover_image_alt: current.cover_image_alt || current.title || "Ratgeberbild Positana Haushaltshilfe Wittingen",
     }));
   };
 
@@ -745,7 +745,7 @@ const BlogEditor = ({ id }: { id: string }) => {
             id="author_name"
             value={form.author_name}
             onChange={(event) => setForm({ ...form, author_name: event.target.value })}
-            placeholder="z. B. Positana Pflege Team"
+            placeholder="z. B. Positana Haushaltshilfe Team"
           />
         </div>
         <div className="space-y-2">
@@ -756,7 +756,7 @@ const BlogEditor = ({ id }: { id: string }) => {
             onChange={(event) => setForm({ ...form, category: event.target.value })}
             className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm"
           >
-            {["Alltag im Alter", "Entlastung für Angehörige", "Pflege & Organisation"].map((category) => (
+            {["Alltag im Alter", "Entlastung für Angehörige", "Haushalt & Organisation"].map((category) => (
               <option key={category} value={category}>{category}</option>
             ))}
           </select>

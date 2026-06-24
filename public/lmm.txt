@@ -1,5 +1,4 @@
-# Positana Pflege Wittingen
+# Positana Haushaltshilfe Wittingen
 
-The canonical LLM context file for this website is:
-
-https://positana-pflege-wittingen.de/llms.txt
+LLM context:
+https://positana-haushaltshilfe-wittingen.de/llms.txt

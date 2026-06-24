@@ -41,7 +41,7 @@ const Kontakt = () => {
 
   return (
     <>
-      <SEO title="Kontakt" description="Kontaktieren Sie Positana Pflege in Wittingen. Kostenlose Beratung unter 05831 7978 oder per Kontaktformular." />
+      <SEO title="Kontakt" description="Kontaktieren Sie Positana Haushaltshilfe in Wittingen. Kostenlose Beratung unter 05831 7978 oder per Kontaktformular." />
       <section className="py-20">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 fade-in-section">

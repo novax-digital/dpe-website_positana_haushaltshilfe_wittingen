@@ -2,7 +2,7 @@ import SEO from "@/components/SEO";
 
 const Impressum = () => (
   <>
-    <SEO title="Impressum" description="Impressum von Positana Pflege Wittingen." noindex />
+    <SEO title="Impressum" description="Impressum von Positana Haushaltshilfe Wittingen." noindex />
     <section className="py-20">
     <div className="container mx-auto px-4 max-w-3xl">
       <h1 className="font-serif text-4xl md:text-5xl mb-8">Impressum</h1>

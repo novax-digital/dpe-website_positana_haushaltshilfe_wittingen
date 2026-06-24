@@ -10,7 +10,7 @@ import type { BlogPost as BlogPostType } from "@/lib/supabase-schema";
 const categoryColors: Record<string, string> = {
   "Alltag im Alter": "bg-primary/10 text-primary",
   "Entlastung für Angehörige": "bg-accent/10 text-accent",
-  "Pflege & Organisation": "bg-muted text-foreground",
+  "Haushalt & Organisation": "bg-muted text-foreground",
 };
 
 type TocItem = {
@@ -84,7 +84,7 @@ const getTextContent = (children: ReactNode): string => {
 };
 
 const coverImage = (post: BlogPostType) => post.cover_image_url || "/og-image.jpg";
-const coverAlt = (post: BlogPostType) => post.cover_image_alt || `${post.title} - Positana Pflege Wittingen`;
+const coverAlt = (post: BlogPostType) => post.cover_image_alt || `${post.title} - Positana Haushaltshilfe Wittingen`;
 
 const BlogCTA = () => (
   <div className="mt-12 rounded-2xl bg-primary/5 border border-primary/10 p-8 md:p-10 text-center">
@@ -163,7 +163,7 @@ const BlogPost = ({ post = null }: { post?: BlogPostType | null }) => {
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted-foreground">
               <span className="inline-flex items-center gap-1.5">
                 <UserRound className="h-4 w-4" />
-                {post.author_name || "Positana Pflege Team"}
+                {post.author_name || "Positana Haushaltshilfe Team"}
               </span>
               {post.published_at && (
                 <time dateTime={post.published_at}>{formatDate(post.published_at)}</time>
