@@ -1,0 +1,19 @@
+---
+export const prerender = true;
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PublicLayout from "@/layouts/PublicLayout.astro";
+import Ablauf from "@/react-pages/Ablauf";
+import { absoluteUrl, careProcessJsonLd } from "@/lib/seo";
+
+const canonicalUrl = absoluteUrl("/ablauf");
+---
+
+<BaseLayout
+  title="So läuft es ab"
+  description="In drei einfachen Schritten zur persönlichen Pflege und Betreuung in Wittingen: kostenlose Beratung, individuelles Angebot und Start der Versorgung."
+  jsonLd={careProcessJsonLd(canonicalUrl)}
+>
+  <PublicLayout currentPath={Astro.url.pathname}>
+    <Ablauf />
+  </PublicLayout>
+</BaseLayout>

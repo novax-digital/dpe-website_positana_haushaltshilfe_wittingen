@@ -1,0 +1,16 @@
+---
+export const prerender = true;
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PublicLayout from "@/layouts/PublicLayout.astro";
+import UeberUns from "@/react-pages/UeberUns";
+---
+
+<BaseLayout
+  title="Über uns"
+  description="Positana Pflege - seit 1993 Ihr verlässlicher Partner für Seniorinnen, Senioren und Angehörige in Wittingen. Erfahren Sie mehr über Team und Werte."
+  schemaType="AboutPage"
+>
+  <PublicLayout currentPath={Astro.url.pathname}>
+    <UeberUns />
+  </PublicLayout>
+</BaseLayout>

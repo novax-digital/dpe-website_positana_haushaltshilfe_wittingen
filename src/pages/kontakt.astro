@@ -1,0 +1,16 @@
+---
+export const prerender = true;
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PublicLayout from "@/layouts/PublicLayout.astro";
+import Kontakt from "@/react-pages/Kontakt";
+---
+
+<BaseLayout
+  title="Kontakt"
+  description="Kontaktieren Sie Positana Pflege in Wittingen. Kostenlose Beratung unter 05831 7978 oder per Kontaktformular."
+  schemaType="ContactPage"
+>
+  <PublicLayout currentPath={Astro.url.pathname}>
+    <Kontakt client:idle />
+  </PublicLayout>
+</BaseLayout>

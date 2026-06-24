@@ -1,0 +1,45 @@
+# Positana Pflege Wittingen
+
+> Ambulanter Pflegedienst für Wittingen mit Grundpflege, Behandlungspflege, Haushaltshilfe, Hausmeisterdienst und Alltagsbegleitung. Positana Pflege begleitet Seniorinnen, Senioren und Angehörige seit 1993.
+
+Positana Pflege Wittingen ist ein Standort der Häusliche Krankenpflegedienst Meike Wertig-Lietz GmbH. Die Website richtet sich an Pflegebedürftige, Angehörige, rechtliche Betreuerinnen und Betreuer sowie Bewerberinnen und Bewerber aus Wittingen und Umgebung.
+
+## Primary Pages
+
+- [Startseite](https://positana-pflege-wittingen.de/): Überblick über ambulante Pflege, Betreuung und Kontaktmöglichkeiten.
+- [Leistungen](https://positana-pflege-wittingen.de/leistungen): Grundpflege, Behandlungspflege, Haushaltshilfe und Hausmeisterdienst.
+- [Ablauf](https://positana-pflege-wittingen.de/ablauf): Ablauf von kostenloser Beratung bis zum Start der Versorgung.
+- [Abrechnung](https://positana-pflege-wittingen.de/abrechnung): Informationen zu Pflegekasse, Krankenkasse, Pflegesachleistungen und Entlastungsbetrag.
+- [FAQ](https://positana-pflege-wittingen.de/faq): Häufige Fragen zu Pflegegrad, Kosten, Behandlungspflege und Angehörigenentlastung.
+- [Ratgeber](https://positana-pflege-wittingen.de/ratgeber): Pflegewissen und Beiträge zu Alltag im Alter, Entlastung und Organisation.
+- [Karriere](https://positana-pflege-wittingen.de/karriere): Pflegejobs, Bewerbung und offene Stellen in Wittingen.
+- [Kontakt](https://positana-pflege-wittingen.de/kontakt): Kontaktformular, Telefon, E-Mail und Adresse.
+
+## Local Context
+
+- Name: Positana Pflege Wittingen
+- Legal entity: Häusliche Krankenpflegedienst Meike Wertig-Lietz GmbH
+- Address: Lange Straße 48, 29378 Wittingen, Niedersachsen, Deutschland
+- Service area: Wittingen und Umgebung
+- Phone: +49 5831 7978
+- Email: info@wl-pflege.de
+- Language: German (de-DE)
+
+## Key Topics
+
+- Ambulante Pflege Wittingen
+- Grundpflege und Behandlungspflege
+- Haushaltshilfe, Alltagsbegleitung und Seniorenbetreuung
+- Hausmeisterdienst
+- Pflegegrad, Pflegekasse, Krankenkasse und Abrechnung
+- Pflegejobs in Wittingen
+
+## Machine-Readable Files
+
+- [Sitemap](https://positana-pflege-wittingen.de/sitemap.xml): Canonical indexable URLs including public pages and published Ratgeber articles.
+- [Full LLM Context](https://positana-pflege-wittingen.de/llms-full.txt): Expanded service, local and contact context.
+
+## Exclusions
+
+- `/admin/` is a private backend area and should not be indexed or summarized as public content.
+- `/impressum` and `/datenschutz` are legal pages and are intentionally marked noindex in page metadata.

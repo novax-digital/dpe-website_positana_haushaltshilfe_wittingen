@@ -1,0 +1,15 @@
+---
+export const prerender = true;
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PublicLayout from "@/layouts/PublicLayout.astro";
+import Abrechnung from "@/react-pages/Abrechnung";
+---
+
+<BaseLayout
+  title="Abrechnung & Kosten"
+  description="Pflegeleistungen direkt mit Pflege- und Krankenkasse abrechnen: Pflegesachleistungen §36, Behandlungspflege §37 und Entlastungsbetrag §45b. Positana Pflege Wittingen berät Sie transparent."
+>
+  <PublicLayout currentPath={Astro.url.pathname}>
+    <Abrechnung />
+  </PublicLayout>
+</BaseLayout>

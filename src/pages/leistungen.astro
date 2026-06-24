@@ -1,0 +1,19 @@
+---
+export const prerender = true;
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PublicLayout from "@/layouts/PublicLayout.astro";
+import Leistungen from "@/react-pages/Leistungen";
+import { absoluteUrl, serviceCatalogJsonLd } from "@/lib/seo";
+
+const canonicalUrl = absoluteUrl("/leistungen");
+---
+
+<BaseLayout
+  title="Leistungen"
+  description="Grundpflege, Behandlungspflege, Haushaltshilfe und Hausmeisterdienst in Wittingen. Positana Pflege betreut Sie zuverlässig und einfühlsam."
+  jsonLd={serviceCatalogJsonLd(canonicalUrl)}
+>
+  <PublicLayout currentPath={Astro.url.pathname}>
+    <Leistungen />
+  </PublicLayout>
+</BaseLayout>

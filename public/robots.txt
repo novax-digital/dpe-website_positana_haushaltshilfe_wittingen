@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# LLM context: https://positana-pflege-wittingen.de/llms.txt
+Sitemap: https://positana-pflege-wittingen.de/sitemap.xml

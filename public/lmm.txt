@@ -1,0 +1,5 @@
+# Positana Pflege Wittingen
+
+The canonical LLM context file for this website is:
+
+https://positana-pflege-wittingen.de/llms.txt

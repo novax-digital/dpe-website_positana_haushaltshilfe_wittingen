@@ -1,0 +1,22 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import PublicLayout from "@/layouts/PublicLayout.astro";
+import Ratgeber from "@/react-pages/Ratgeber";
+import { getPublishedBlogPosts } from "@/lib/supabase.server";
+import { absoluteUrl, blogCollectionJsonLd } from "@/lib/seo";
+
+const articles = await getPublishedBlogPosts();
+const canonicalUrl = absoluteUrl("/ratgeber");
+Astro.response.headers.set("Cache-Control", "public, s-maxage=900, stale-while-revalidate=86400");
+---
+
+<BaseLayout
+  title="Ratgeber"
+  description="Tipps und Wissen rund um Pflege, Entlastung und Alltag im Alter. Der Ratgeber von Positana Pflege Wittingen."
+  schemaType="CollectionPage"
+  jsonLd={blogCollectionJsonLd(articles, canonicalUrl)}
+>
+  <PublicLayout currentPath={Astro.url.pathname}>
+    <Ratgeber articles={articles} />
+  </PublicLayout>
+</BaseLayout>
