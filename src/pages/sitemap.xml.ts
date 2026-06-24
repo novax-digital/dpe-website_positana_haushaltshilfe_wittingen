@@ -60,9 +60,9 @@ export const GET: APIRoute = async () => {
     lastmod: formatDate(post.updated_at || post.published_at),
     changefreq: "monthly",
     priority: "0.6",
-    image: post.cover_image_url
+  image: post.cover_image_url
       ? {
-          loc: post.cover_image_url,
+          loc: absoluteUrl(post.cover_image_url),
           title: post.cover_image_alt || post.title,
         }
       : undefined,

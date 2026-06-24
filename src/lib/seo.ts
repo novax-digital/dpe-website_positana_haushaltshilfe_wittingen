@@ -1,5 +1,5 @@
 import type { BlogPost, JobListing } from "@/lib/supabase-schema";
-import { LANDING_PAGES, type LandingPage } from "@/lib/landing-pages";
+import { LANDING_PAGES, LOCATION_LANDING_PAGES, type LandingPage } from "@/lib/landing-pages";
 
 export const SITE_URL = "https://positana-pflege-wittingen.de";
 export const SITE_NAME = "Positana Pflege Wittingen";
@@ -29,7 +29,7 @@ export const GEO = {
   position: "52.7264;10.7368",
 };
 
-export const SERVICE_AREAS = ["Wittingen"];
+export const SERVICE_AREAS = LOCATION_LANDING_PAGES.map((page) => page.areaServed);
 
 export const SERVICES = [
   {
@@ -187,6 +187,8 @@ export const normalizePath = (pathname: string) => {
 };
 
 export const getRouteByPath = (path: string) => PUBLIC_SEO_ROUTES.find((route) => route.path === normalizePath(path));
+
+const blogImageUrl = (post: BlogPost, fallback = "/og-image.jpg") => absoluteUrl(post.cover_image_url || fallback);
 
 export const serviceAreaJsonLd = SERVICE_AREAS.map((name) => ({
   "@type": "City",
@@ -408,7 +410,7 @@ export const blogCollectionJsonLd = (posts: BlogPost[], canonicalUrl: string) =>
     headline: post.title,
     description: post.excerpt || post.title,
     url: absoluteUrl(`/ratgeber/${post.slug}`),
-    image: post.cover_image_url ? [post.cover_image_url] : [absoluteUrl("/og-image.jpg")],
+    image: [blogImageUrl(post)],
     datePublished: post.published_at,
     dateModified: post.updated_at || post.published_at,
     author: blogAuthorJsonLd(post.author_name),
@@ -459,7 +461,7 @@ export const blogPostJsonLd = (post: BlogPost, canonicalUrl: string, imageUrl = 
   },
   headline: post.title,
   description: post.excerpt || post.title,
-  image: [post.cover_image_url || imageUrl],
+  image: [blogImageUrl(post, imageUrl)],
   datePublished: post.published_at,
   dateModified: post.updated_at || post.published_at,
   author: blogAuthorJsonLd(post.author_name),
@@ -469,7 +471,7 @@ export const blogPostJsonLd = (post: BlogPost, canonicalUrl: string, imageUrl = 
   inLanguage: SITE_LANGUAGE,
   articleSection: post.category || "Pflege-Ratgeber",
   keywords: [post.category, "Pflege Wittingen", "Ambulante Pflege", "Seniorenbetreuung"].filter(Boolean),
-  ...(post.cover_image_alt ? { thumbnailUrl: post.cover_image_url || imageUrl } : {}),
+  ...(post.cover_image_alt ? { thumbnailUrl: blogImageUrl(post, imageUrl) } : {}),
   ...(post.reading_time_minutes ? { timeRequired: `PT${post.reading_time_minutes}M` } : {}),
   ...(wordCount(post.content) ? { wordCount: wordCount(post.content) } : {}),
 });
